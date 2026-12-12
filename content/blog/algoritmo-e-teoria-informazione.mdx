@@ -1,0 +1,170 @@
+---
+title: "Algoritmo di Wordle: come funziona e cosa c'entra la teoria dell'informazione"
+metaTitle: "Algoritmo di Wordle e teoria dell'informazione | Parolì"
+description: "Come funziona l'algoritmo di Wordle: i colori in due passaggi, cosa fa un solver e come l'entropia misura quanto vale un tentativo, con dati su Parolì."
+slug: "algoritmo-e-teoria-informazione"
+primaryKeyword: "algoritmo wordle"
+secondaryKeywords: ["entropia", "solver", "teoria dell'informazione"]
+pillar: "B"
+category: "strategie"
+author: "redazione"
+datePublished: "2026-12-12"
+dateModified: "2026-12-12"
+readingMinutes: 9
+featuredImageAlt: "Schema di una riga di Parolì con le possibili combinazioni di colori che si diramano come un albero"
+inBreve: "L'algoritmo di Wordle confronta il tuo tentativo con la soluzione in due passaggi: prima segna le lettere verdi, poi le gialle solo per le copie rimaste. Un solver usa questi colori per scartare le parole incompatibili e sceglie i tentativi che, in media, danno più informazione: su Parolì AORTE porta circa 6 bit, sui 10,74 necessari per individuare una soluzione."
+tldr:
+  - "I colori si calcolano in due passaggi: prima i verdi, poi i gialli per le copie rimaste."
+  - "Un solver tiene solo le parole compatibili con tutti i colori visti finora."
+  - "Con 1.709 soluzioni servono circa 10,74 bit, cioè quasi 11 domande sì/no."
+  - "Esistono 3^5 = 243 schemi di colori, ma 5 sono impossibili: ne restano 238."
+  - "AORTE è la parola che dà più informazione al primo tentativo: 6,07 bit."
+faq:
+  - q: "Wordle usa un algoritmo per scegliere la parola del giorno?"
+    a: "Su Parolì la parola del giorno è presa da un elenco di circa 1.700 parole comuni scelte a mano, ed è la stessa per tutti. L'algoritmo di cui parliamo qui è quello che colora le lettere e quello che usano i solver per scegliere i tentativi."
+  - q: "Che cos'è un solver di Wordle?"
+    a: "È un programma che, dopo ogni tentativo, scarta le parole incompatibili con i colori ottenuti e sceglie il tentativo successivo, di solito quello che in media riduce di più le parole possibili."
+  - q: "Cosa vuol dire che una parola vale 6 bit?"
+    a: "Vuol dire che, in media, il suo schema di colori ti dà tanta informazione quanto sei risposte a domande sì/no ben scelte, ognuna delle quali dimezza le possibilità."
+  - q: "Usare un solver è barare?"
+    a: "Dipende da te: il gioco è pensato per essere risolto con la tua testa. Capire come ragiona un solver però è un ottimo modo per migliorare il tuo metodo."
+related: ["strategie-per-vincere", "migliori-parole-di-partenza", "lettere-piu-frequenti-italiano"]
+---
+
+## Come funziona l'algoritmo di Wordle che colora le lettere?
+
+L'algoritmo di Wordle confronta il tuo tentativo con la soluzione in due passaggi: nel primo segna di verde le lettere giuste al posto giusto, nel secondo segna di giallo le altre lettere, ma solo finché nella soluzione restano copie non ancora "usate". Tutto quello che avanza diventa grigio. Su Parolì funziona esattamente così.
+
+Ecco i due passaggi, in parole semplici:
+
+1. **Primo passaggio, i verdi**: confronti casella per casella. Se la lettera coincide, è verde. Le lettere della soluzione che non hanno trovato un verde finiscono in una "scorta".
+2. **Secondo passaggio, i gialli**: riprendi le lettere del tentativo che non sono verdi, da sinistra a destra. Se la lettera è nella scorta, diventa gialla e la togli dalla scorta; altrimenti è grigia.
+
+Vediamolo con un tentativo che ha lettere ripetute, con soluzione TESTA:
+
+<Tiles word="SETTE" states="pcpca" />
+
+*Soluzione: TESTA.* Nel primo passaggio la E in seconda posizione e la T in quarta sono verdi; nella scorta restano T, S e A. Nel secondo passaggio la S diventa gialla, la prima T diventa gialla (usa la T rimasta nella scorta), mentre la E finale è grigia: l'unica E della soluzione è già stata "spesa" dal verde.
+
+## Perché servono proprio due passaggi?
+
+Servono perché i verdi devono avere la precedenza: se colorassi le lettere da sinistra a destra in un colpo solo, una copia in più potrebbe prendersi un giallo che non le spetta. Guarda questo caso, con soluzione PORTA:
+
+<Tiles word="CARTA" states="aaccc" />
+
+*Soluzione: PORTA.* La soluzione ha una sola A, in fondo. Con un solo passaggio da sinistra a destra, la prima A di CARTA diventerebbe gialla e quella finale verde, facendoti credere che le A siano due. Con i due passaggi, invece, la A finale prende il verde e la prima A resta grigia: le informazioni sono corrette.
+
+È per questo che una lettera può essere verde in una casella e grigia in un'altra. Se vuoi tutti i casi con le doppie, li trovi nella guida alle [lettere ripetute](/blog/lettere-ripetute).
+
+## Che cosa fa un solver?
+
+Un solver è un programma che tiene un elenco delle parole ancora possibili e, dopo ogni tentativo, scarta tutte quelle che non avrebbero prodotto gli stessi colori. È lo stesso ragionamento che fai tu, ma fatto in modo sistematico.
+
+Il trucco è semplice: per ogni parola candidata, il solver si chiede "se la soluzione fosse questa, il mio tentativo avrebbe dato questi colori?". Se la risposta è no, la parola esce dall'elenco. Vediamolo con soluzione CORTE:
+
+<Tiles word="SARTO" states="aaccp" />
+
+*Soluzione: CORTE.* Delle 1.709 soluzioni di Parolì, solo sei danno esattamente questi colori con SARTO: CORTE, CORTI, FORTE, FORTI, PORTE e TORTE.
+
+<Tiles word="PULCE" states="aaapc" />
+
+*Soluzione: CORTE.* Il secondo tentativo, PULCE, separa le sei candidate: l'unica compatibile con una C gialla e una E verde in fondo è CORTE. Al terzo tentativo il solver vince.
+
+La parte difficile, per un solver, non è filtrare: è **scegliere quale parola giocare**. Ed è qui che entra in gioco la teoria dell'informazione.
+
+## Che cos'è l'informazione, in parole semplici?
+
+L'informazione è quanto una risposta riduce la tua incertezza, e si misura in **bit**: un bit è la quantità di informazione che ottieni da una domanda sì/no le cui due risposte sono ugualmente probabili, cioè una domanda che dimezza le possibilità. È l'idea alla base della teoria dell'informazione di Claude Shannon.
+
+Pensa al gioco delle venti domande. Se chiedi "È un animale?" e la risposta può essere sì o no con la stessa probabilità, guadagni un bit. Se chiedi "È un ornitorinco?", quasi sempre la risposta sarà no e imparerai pochissimo.
+
+Con Parolì vale lo stesso. Le soluzioni sono 1.709, e per individuarne una servono log2(1.709) = **10,74 bit**: in pratica, quasi 11 domande sì/no perfette, ognuna capace di dimezzare le possibilità.
+
+La buona notizia è che un tentativo non è una domanda sì/no: è una domanda con moltissime risposte possibili, una per ogni schema di colori. Per questo può darti molto più di un bit alla volta.
+
+## Quanti schemi di colori possono uscire?
+
+Gli schemi possibili sono 3^5 = 243: ognuna delle cinque caselle può essere verde, gialla o grigia, quindi 3 × 3 × 3 × 3 × 3. Ma non tutti possono uscire davvero.
+
+Abbiamo confrontato ogni parola accettata dal gioco (6.031) con ogni soluzione (1.709): gli schemi che compaiono almeno una volta sono **238**. I cinque che mancano sono quelli con quattro verdi e una gialla, e il motivo è logico: se quattro lettere sono al posto giusto, la quinta non può trovarsi "in un'altra posizione", perché l'unica casella libera è proprio la sua.
+
+Ogni schema è come una risposta diversa alla tua domanda. Più schemi diversi può produrre un tentativo, e più sono distribuiti in modo equilibrato, più quel tentativo è informativo.
+
+## Come si misura quanto è buona una parola?
+
+Si misura con l'**entropia**, cioè l'informazione media che ti aspetti di ricevere dai colori. Per calcolarla si prende ogni possibile schema di colori, si guarda quante soluzioni lo produrrebbero e si fa una media dell'informazione di ciascuno, pesata sulla sua probabilità.
+
+L'intuizione è questa:
+
+- una parola che quasi sempre dà lo stesso schema (per esempio tutto grigio) è come chiedere "È un ornitorinco?": entropia bassa;
+- una parola che divide le soluzioni in tanti gruppi piccoli e simili tra loro è come una domanda ben fatta: entropia alta.
+
+Ecco i valori che abbiamo calcolato per alcune parole, sulle 1.709 soluzioni di Parolì. "In media restano" è il numero medio di parole compatibili dopo il tentativo; "caso peggiore" è il gruppo più numeroso che può restarti.
+
+| Parola | Informazione attesa | Schemi diversi | In media restano | Caso peggiore |
+|---|---|---|---|---|
+| AORTE | 6,07 bit | 149 | 43,4 | 156 |
+| CARIE | 6 bit | 140 | 42,2 | 98 |
+| SARTO | 6 bit | 144 | 46 | 116 |
+| SERIO | 5,96 bit | 135 | 44,9 | 128 |
+| REATO | 5,93 bit | 136 | 48,4 | 171 |
+| ATRIO | 5,86 bit | 124 | 47,1 | 141 |
+| CARTE | 5,86 bit | 129 | 47,8 | 128 |
+| AUDIO | 5,06 bit | 98 | 87,4 | 200 |
+| GIOIA | 4,94 bit | 89 | 94,2 | 243 |
+| ZUPPA | 3,41 bit | 49 | 282,5 | 522 |
+| MAMMA | 3,08 bit | 38 | 374,6 | 714 |
+
+Il confronto parla da solo. AORTE porta in media 6,07 bit: dopo il primo tentativo ti restano, in media, 43,4 parole su 1.709. MAMMA, con appena due lettere diverse, si ferma a 3,08 bit e ti lascia in media 374,6 parole.
+
+Nota anche AUDIO: con quattro vocali sembra una scelta furba, ma si ferma a 5,06 bit. Le vocali compaiono in quasi tutte le parole, quindi dicono poco su quale parola sia; sono le consonanti frequenti, come R e T, a fare la differenza. Le percentuali di ogni lettera sono nell'analisi delle [lettere più frequenti in italiano](/blog/lettere-piu-frequenti-italiano).
+
+## Quali parole danno più informazione al primo tentativo?
+
+Tra tutte le 6.031 parole accettate dal gioco, quella con l'informazione attesa più alta è AORTE, con 6,07 bit. Ecco le prime dieci:
+
+| Posizione | Parola | Informazione attesa | In media restano |
+|---|---|---|---|
+| 1 | AORTE | 6,07 bit | 43,4 |
+| 2 | REITA | 6,07 bit | 38,2 |
+| 3 | SERIA | 6,06 bit | 40,3 |
+| 4 | TIARE | 6,06 bit | 44,5 |
+| 5 | SARTI | 6,02 bit | 43,1 |
+| 6 | CARIE | 6 bit | 42,2 |
+| 7 | CARIO | 6 bit | 44 |
+| 8 | REATI | 6 bit | 44 |
+| 9 | SARTO | 6 bit | 46 |
+| 10 | SAREI | 5,98 bit | 40,7 |
+
+AORTE e REITA hanno lo stesso valore arrotondato, 6,07 bit. In fondo alla classifica ci sono invece parole straniere piene di lettere rare: HIPPY (2,4 bit), HOBBY (2,25 bit) e KAYAK (1,87 bit).
+
+Due cose da notare:
+
+- **AORTE è in cima anche alla nostra classifica "copertura + verdi attesi"**, calcolata con un metodo molto più semplice. I due approcci, quindi, puntano nella stessa direzione: trovi i dettagli nell'articolo sulle [migliori parole di partenza](/blog/migliori-parole-di-partenza).
+- **Un solver non bada a quanto è comune una parola**: REITA, TIARE o CARIO sono valide, ma poco usate. Se preferisci aprire con parole familiari, AORTE, SERIA, CARIE e SARTO sono a un soffio dal massimo.
+
+## Un solver gioca meglio di te?
+
+Un solver è più sistematico di te, ma non è infallibile, e conoscere i suoi limiti ti aiuta a usare le sue idee. Scegliere a ogni turno il tentativo con più informazione attesa è una strategia molto buona, ma guarda un passo avanti alla volta e non garantisce il minor numero di tentativi sull'intera partita.
+
+Inoltre, un solver funziona bene solo se conosce l'elenco delle soluzioni possibili. Tu hai un altro vantaggio: sai che le soluzioni sono parole comuni, e a parità di indizi puoi scommettere sulla più familiare.
+
+Cosa puoi portarti a casa, senza fare calcoli:
+
+1. **Apri con una parola equilibrata**, con vocali e consonanti frequenti tutte diverse: è ciò che premia l'entropia.
+2. **Pensa per gruppi**: un buon tentativo divide le parole possibili in tanti gruppi piccoli, non ne prova una sola.
+3. **Quando restano molte parole simili, separale**: una parola che non può essere la soluzione può valere più di un tentativo "a colpo sicuro".
+4. **A parità di informazione, scegli la parola più comune**.
+
+Il metodo completo, passo per passo, è nella guida alle [strategie per vincere](/blog/strategie-per-vincere). E quando vuoi metterlo alla prova, [gioca alla parola di oggi](/).
+
+## Nota di metodo
+
+Tutti i numeri di questo articolo sono stati calcolati da noi il 12 dicembre 2026 con lo script `scripts/blog/entropy.mjs`, sugli elenchi di parole del sito: le 1.709 parole soluzione (`answers-it.json`) e le 6.031 parole accettate di cinque lettere (`valid-it.json`), senza accenti.
+
+- **Colori**: lo script usa lo stesso algoritmo in due passaggi del gioco (prima i verdi, poi i gialli per le copie rimaste).
+- **Informazione attesa (entropia)**: per ogni parola abbiamo raggruppato le 1.709 soluzioni secondo lo schema di colori che produrrebbero, e calcolato la media dell'informazione dei gruppi, pesata sulla loro grandezza. Abbiamo considerato tutte le soluzioni ugualmente probabili.
+- **In media restano**: il numero medio di soluzioni compatibili con i colori ottenuti, supponendo che la soluzione sia una qualsiasi delle 1.709.
+- **Schemi osservati**: abbiamo confrontato ogni parola accettata con ogni soluzione e contato gli schemi di colori diversi che compaiono.
+
+I valori sono arrotondati a due decimali (a uno per le parole che restano) e riportati con la virgola. Sono medie calcolate sul nostro elenco: non dicono come andrà la tua partita di oggi, e un elenco di soluzioni diverso darebbe numeri diversi.

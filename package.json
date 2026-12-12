@@ -1,0 +1,50 @@
+{
+  "name": "wordle-italiano",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wordle Italiano: il gioco di parole di 5 lettere in italiano, gratis, ogni giorno.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "words": "node scripts/build-words.mjs",
+    "check:schema": "node scripts/check-jsonld.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "check:seo": "node scripts/check-seo.mjs",
+    "check": "npm run check:schema && npm run check:links && npm run check:seo",
+    "indexnow": "node scripts/indexnow.mjs",
+    "lhci": "npx --yes @lhci/cli@0.15.x autorun",
+    "schede": "node scripts/build-schede.mjs",
+    "stats": "node scripts/compute-stats.mjs",
+    "merge-definitions": "node scripts/merge-definitions.mjs",
+    "data": "npm run words && npm run merge-definitions && npm run stats && npm run schede"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "next": "^16.4.6",
+    "next-mdx-remote": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remark-gfm": "^4.0.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "an-array-of-italian-words": "^1.2.0",
+    "dictionary-it": "^2.0.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

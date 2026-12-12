@@ -1,0 +1,1844 @@
+{
+  "cacio": {
+    "parola": "cacio",
+    "categoria": "sostantivo maschile",
+    "definizione": "Formaggio, termine usato soprattutto nell'Italia centrale e meridionale, ad esempio nella pasta *cacio e pepe*.",
+    "esempio": "Il nonno ha preparato la pasta cacio e pepe per tutta la famiglia.",
+    "etimologia": "Dal latino *caseus* 'formaggio'."
+  },
+  "caffe": {
+    "parola": "caffè",
+    "categoria": "sostantivo maschile",
+    "definizione": "Bevanda scura e aromatica preparata con i semi tostati e macinati di una pianta tropicale; anche il locale dove la si beve.",
+    "esempio": "Ogni mattina mia madre beve un caffè prima di uscire.",
+    "etimologia": "Dal turco *kahve*, a sua volta dall'arabo *qahwa*."
+  },
+  "calce": {
+    "parola": "calce",
+    "categoria": "sostantivo femminile",
+    "definizione": "Sostanza bianca ottenuta cuocendo il calcare, usata in edilizia per preparare malte e intonaci. *In calce*: in fondo a un foglio.",
+    "esempio": "I muratori hanno mescolato la calce con sabbia e acqua.",
+    "etimologia": "Dal latino *calx, calcis*."
+  },
+  "calci": {
+    "parola": "calci",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *calcio*: colpi dati con il piede.",
+    "esempio": "Il bambino dava calci al pallone nel cortile."
+  },
+  "calda": {
+    "parola": "calda",
+    "categoria": "aggettivo",
+    "definizione": "Femminile di *caldo*: che ha una temperatura alta.",
+    "esempio": "La zuppa è ancora troppo calda per mangiarla."
+  },
+  "caldi": {
+    "parola": "caldi",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale maschile di *caldo*: che hanno una temperatura alta.",
+    "esempio": "In estate i pomeriggi sono molto caldi."
+  },
+  "caldo": {
+    "parola": "caldo",
+    "categoria": "aggettivo e sostantivo maschile",
+    "definizione": "Che ha una temperatura elevata; come sostantivo, la temperatura alta dell'aria o di un ambiente.",
+    "esempio": "Oggi fa così caldo che andiamo al mare.",
+    "etimologia": "Dal latino *calidus*, forma popolare *caldus*."
+  },
+  "calle": {
+    "parola": "calle",
+    "categoria": "sostantivo femminile",
+    "definizione": "A Venezia, strada stretta che passa tra le case.",
+    "esempio": "Abbiamo percorso una calle stretta per arrivare al ponte.",
+    "etimologia": "Dal latino *callis* 'sentiero'."
+  },
+  "calli": {
+    "parola": "calli",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *callo*: ispessimenti duri della pelle; anche plurale di *calle*, le strette vie veneziane.",
+    "esempio": "Dopo la lunga camminata aveva i calli ai piedi."
+  },
+  "callo": {
+    "parola": "callo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Ispessimento duro della pelle causato da sfregamento o pressione, frequente su mani e piedi. *Fare il callo*: abituarsi.",
+    "esempio": "Le scarpe nuove mi hanno fatto venire un callo.",
+    "etimologia": "Dal latino *callum*."
+  },
+  "calma": {
+    "parola": "calma",
+    "categoria": "sostantivo femminile",
+    "definizione": "Stato di tranquillità, senza agitazione né fretta; anche assenza di vento o di onde.",
+    "esempio": "Mantieni la calma e leggi bene la domanda.",
+    "etimologia": "Dal latino tardo *cauma* 'calura', dal greco *kaûma*."
+  },
+  "calme": {
+    "parola": "calme",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale femminile di *calmo*: tranquille, senza agitazione.",
+    "esempio": "Le acque del lago erano calme e limpide."
+  },
+  "calmo": {
+    "parola": "calmò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *calmare*: rese tranquillo, placò.",
+    "esempio": "La maestra calmò i bambini raccontando una storia."
+  },
+  "calvo": {
+    "parola": "calvo",
+    "categoria": "aggettivo",
+    "definizione": "Che non ha capelli o ne ha pochissimi.",
+    "esempio": "Mio zio è calvo e d'inverno porta sempre un berretto.",
+    "etimologia": "Dal latino *calvus*."
+  },
+  "calza": {
+    "parola": "calza",
+    "categoria": "sostantivo femminile",
+    "definizione": "Indumento a maglia che copre il piede e una parte della gamba.",
+    "esempio": "Ho trovato una calza bucata nel cassetto.",
+    "etimologia": "Dal latino tardo *calcea*, da *calceus* 'scarpa'."
+  },
+  "calze": {
+    "parola": "calze",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *calza*: indumenti a maglia per piedi e gambe.",
+    "esempio": "Metti le calze di lana, fuori fa freddo."
+  },
+  "cambi": {
+    "parola": "cambi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *cambio*: sostituzioni, scambi; anche i dispositivi per cambiare marcia.",
+    "esempio": "L'allenatore ha fatto due cambi nel secondo tempo."
+  },
+  "campi": {
+    "parola": "campi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *campo*: terreni coltivati; anche spazi attrezzati per lo sport.",
+    "esempio": "A luglio i campi di grano sono tutti dorati."
+  },
+  "campo": {
+    "parola": "campò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *campare*: visse, riuscì a mantenersi.",
+    "esempio": "Il vecchio pescatore campò fino a novant'anni."
+  },
+  "canoa": {
+    "parola": "canoa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Piccola imbarcazione leggera e stretta, spinta a mano con una pagaia.",
+    "esempio": "In estate abbiamo fatto un giro in canoa sul fiume.",
+    "etimologia": "Dallo spagnolo *canoa*, di origine caraibica."
+  },
+  "canoe": {
+    "parola": "canoe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *canoa*: piccole imbarcazioni spinte con la pagaia.",
+    "esempio": "Sul lago si possono noleggiare canoe per un'ora."
+  },
+  "canto": {
+    "parola": "cantò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *cantare*: emise suoni musicali con la voce.",
+    "esempio": "Il coro cantò una canzone natalizia in piazza."
+  },
+  "cappa": {
+    "parola": "cappa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Mantello ampio con cappuccio; anche struttura sopra i fornelli che aspira fumi e odori.",
+    "esempio": "Accendi la cappa mentre friggi le patate.",
+    "etimologia": "Dal latino tardo *cappa*."
+  },
+  "cappe": {
+    "parola": "cappe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *cappa*: mantelli con cappuccio; aspiratori da cucina.",
+    "esempio": "I cavalieri della sfilata indossavano cappe rosse."
+  },
+  "capra": {
+    "parola": "capra",
+    "categoria": "sostantivo femminile",
+    "definizione": "Mammifero ruminante con corna e barbetta, allevato per il latte, la carne e il pelo.",
+    "esempio": "La capra si arrampicava agile sulle rocce.",
+    "etimologia": "Dal latino *capra*."
+  },
+  "capro": {
+    "parola": "capro",
+    "categoria": "sostantivo maschile",
+    "definizione": "Maschio della capra, detto anche becco. *Capro espiatorio*: chi viene incolpato al posto di altri.",
+    "esempio": "Il capro guidava il gregge lungo il sentiero.",
+    "etimologia": "Dal latino *caper, capri*."
+  },
+  "carie": {
+    "parola": "carie",
+    "categoria": "sostantivo femminile invariabile",
+    "definizione": "Malattia che rovina lentamente i tessuti duri del dente, creando piccoli buchi.",
+    "esempio": "Il dentista ha trovato una piccola carie.",
+    "etimologia": "Dal latino *caries* 'putrefazione'."
+  },
+  "carne": {
+    "parola": "carne",
+    "categoria": "sostantivo femminile",
+    "definizione": "Parte muscolare del corpo degli animali, usata come cibo; anche i tessuti molli del corpo umano.",
+    "esempio": "Stasera ceniamo con carne alla griglia e verdure.",
+    "etimologia": "Dal latino *caro, carnis*."
+  },
+  "carni": {
+    "parola": "carni",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *carne*: diversi tipi di carne usati come cibo.",
+    "esempio": "Il macellaio vende carni di ottima qualità."
+  },
+  "carpa": {
+    "parola": "carpa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Pesce d'acqua dolce dal corpo robusto, comune in laghi e stagni.",
+    "esempio": "Nello stagno del parco nuota una grossa carpa.",
+    "etimologia": "Dal latino tardo *carpa*."
+  },
+  "carpe": {
+    "parola": "carpe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *carpa*: pesci d'acqua dolce.",
+    "esempio": "I bambini davano da mangiare alle carpe del laghetto."
+  },
+  "carpo": {
+    "parola": "carpo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Insieme delle piccole ossa del polso, tra l'avambraccio e la mano.",
+    "esempio": "Il medico ha controllato le ossa del carpo dopo la caduta.",
+    "etimologia": "Dal greco *karpós* 'polso'."
+  },
+  "carri": {
+    "parola": "carri",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *carro*: veicoli a ruote per il trasporto.",
+    "esempio": "Al carnevale sfilano carri colorati e allegri."
+  },
+  "carro": {
+    "parola": "carro",
+    "categoria": "sostantivo maschile",
+    "definizione": "Veicolo a ruote, trainato da animali o da mezzi a motore, usato per trasportare carichi.",
+    "esempio": "Il contadino caricò il fieno sul carro.",
+    "etimologia": "Dal latino *carrus*, di origine gallica."
+  },
+  "carta": {
+    "parola": "carta",
+    "categoria": "sostantivo femminile",
+    "definizione": "Materiale sottile fatto di fibre vegetali, usato per scrivere, stampare e avvolgere; anche documento o carta da gioco.",
+    "esempio": "Mi serve un foglio di carta per la lista della spesa.",
+    "etimologia": "Dal latino *charta*, dal greco *chártēs*."
+  },
+  "carte": {
+    "parola": "carte",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *carta*: fogli, documenti; anche le carte da gioco.",
+    "esempio": "Dopo cena giochiamo a carte con i nonni."
+  },
+  "casco": {
+    "parola": "cascò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *cascare*: cadde.",
+    "esempio": "Il bambino inciampò e cascò sul prato."
+  },
+  "cassa": {
+    "parola": "cassa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Contenitore robusto, spesso di legno, per trasportare o conservare oggetti; anche il banco dove si paga nei negozi.",
+    "esempio": "Paghiamo alla cassa e poi torniamo a casa.",
+    "etimologia": "Dal latino *capsa* 'scatola'."
+  },
+  "casse": {
+    "parola": "casse",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *cassa*: contenitori; banchi di pagamento; anche altoparlanti.",
+    "esempio": "Al supermercato tutte le casse erano affollate."
+  },
+  "casto": {
+    "parola": "casto",
+    "categoria": "aggettivo",
+    "definizione": "Puro e moderato nei comportamenti; in senso figurato, semplice e sobrio, senza eccessi.",
+    "esempio": "La chiesa ha uno stile casto ed elegante, senza decorazioni inutili.",
+    "etimologia": "Dal latino *castus* 'puro'."
+  },
+  "causa": {
+    "parola": "causa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Ciò che produce un effetto, il motivo di qualcosa; anche processo davanti a un giudice.",
+    "esempio": "La pioggia è stata la causa del ritardo.",
+    "etimologia": "Dal latino *causa*."
+  },
+  "cause": {
+    "parola": "cause",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *causa*: motivi, origini; anche processi in tribunale.",
+    "esempio": "Gli scienziati studiano le cause del cambiamento climatico."
+  },
+  "cauto": {
+    "parola": "cauto",
+    "categoria": "aggettivo",
+    "definizione": "Prudente, attento a evitare rischi e pericoli.",
+    "esempio": "Sii cauto quando attraversi la strada.",
+    "etimologia": "Dal latino *cautus*, participio di *cavere* 'stare in guardia'."
+  },
+  "cavia": {
+    "parola": "cavia",
+    "categoria": "sostantivo femminile",
+    "definizione": "Piccolo roditore domestico, detto anche porcellino d'India; in senso figurato, chi fa da soggetto di una prova.",
+    "esempio": "Mia sorella ha una cavia che adora le carote."
+  },
+  "cavie": {
+    "parola": "cavie",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *cavia*: porcellini d'India; anche persone su cui si prova qualcosa.",
+    "esempio": "Per la nuova ricetta abbiamo fatto da cavie a nostra zia."
+  },
+  "cedri": {
+    "parola": "cedri",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *cedro*: grandi alberi sempreverdi; anche agrumi dalla buccia spessa.",
+    "esempio": "I cedri del Libano sono alberi maestosi."
+  },
+  "cedro": {
+    "parola": "cedro",
+    "categoria": "sostantivo maschile",
+    "definizione": "Grande albero sempreverde delle conifere, dal legno profumato; anche agrume simile a un grosso limone.",
+    "esempio": "Nel giardino della villa cresce un antico cedro.",
+    "etimologia": "Nel senso di albero, dal latino *cedrus*, dal greco *kédros*."
+  },
+  "cella": {
+    "parola": "cella",
+    "categoria": "sostantivo femminile",
+    "definizione": "Piccola stanza chiusa, come quella di un convento o di un carcere; anche ciascuna celletta dell'alveare.",
+    "esempio": "Il monaco passava ore a leggere nella sua cella.",
+    "etimologia": "Dal latino *cella* 'stanzetta'."
+  },
+  "celle": {
+    "parola": "celle",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *cella*: piccole stanze; cellette dell'alveare.",
+    "esempio": "Le api riempiono di miele le celle dell'alveare."
+  },
+  "cenni": {
+    "parola": "cenni",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *cenno*: gesti o segnali; anche brevi spiegazioni.",
+    "esempio": "Con pochi cenni mi ha indicato la strada."
+  },
+  "cenno": {
+    "parola": "cenno",
+    "categoria": "sostantivo maschile",
+    "definizione": "Gesto o segnale fatto con la testa, la mano o gli occhi; anche breve accenno a un argomento.",
+    "esempio": "Mi ha fatto un cenno con la mano per salutarmi."
+  },
+  "censo": {
+    "parola": "censo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Patrimonio e reddito di una persona; nell'antica Roma, registrazione dei cittadini e dei loro beni.",
+    "esempio": "Un tempo il diritto di voto dipendeva dal censo.",
+    "etimologia": "Dal latino *census*."
+  },
+  "cento": {
+    "parola": "cento",
+    "categoria": "aggettivo numerale",
+    "definizione": "Numero che corrisponde a dieci volte dieci.",
+    "esempio": "La nonna ha quasi cento anni ma è ancora vivace.",
+    "etimologia": "Dal latino *centum*."
+  },
+  "ceppi": {
+    "parola": "ceppi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *ceppo*: grossi pezzi di tronco o di legna da ardere.",
+    "esempio": "Il nonno ha messo due ceppi nel camino."
+  },
+  "ceppo": {
+    "parola": "ceppo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Parte bassa del tronco con le radici, rimasta dopo il taglio; grosso pezzo di legna; anche origine di una famiglia.",
+    "esempio": "Ci siamo seduti su un vecchio ceppo nel bosco.",
+    "etimologia": "Dal latino *cippus* 'palo, cippo'."
+  },
+  "certa": {
+    "parola": "certa",
+    "categoria": "aggettivo",
+    "definizione": "Femminile di *certo*: sicura, senza dubbi; davanti a un nome, una tale.",
+    "esempio": "Sono certa di aver chiuso la porta di casa."
+  },
+  "certe": {
+    "parola": "certe",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale femminile di *certo*: sicure; davanti a un nome, alcune.",
+    "esempio": "Certe volte preferisco leggere in silenzio."
+  },
+  "certi": {
+    "parola": "certi",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale maschile di *certo*: sicuri; davanti a un nome, alcuni.",
+    "esempio": "Certi film mi fanno sempre ridere."
+  },
+  "certo": {
+    "parola": "certo",
+    "categoria": "aggettivo e avverbio",
+    "definizione": "Sicuro, che non lascia dubbi; come avverbio, sì, sicuramente.",
+    "esempio": "Certo, ti aiuto volentieri a fare i compiti.",
+    "etimologia": "Dal latino *certus*."
+  },
+  "cervo": {
+    "parola": "cervo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Grande mammifero ruminante dei boschi; il maschio ha corna ramificate chiamate palchi.",
+    "esempio": "All'alba abbiamo visto un cervo al limite del bosco.",
+    "etimologia": "Dal latino *cervus*."
+  },
+  "ceste": {
+    "parola": "ceste",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *cesta*: grandi cesti intrecciati, di solito di vimini.",
+    "esempio": "Le ceste erano piene di mele appena raccolte."
+  },
+  "cesti": {
+    "parola": "cesti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *cesto*: recipienti intrecciati.",
+    "esempio": "Al mercato vendono cesti di vimini fatti a mano."
+  },
+  "cesto": {
+    "parola": "cesto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Recipiente intrecciato di vimini o di altro materiale, con o senza manico; nella pallacanestro, il canestro.",
+    "esempio": "Ha messo il pane nel cesto sulla tavola.",
+    "etimologia": "Collegato al latino *cista* 'cesta', dal greco *kístē*."
+  },
+  "cetra": {
+    "parola": "cetra",
+    "categoria": "sostantivo femminile",
+    "definizione": "Antico strumento musicale a corde pizzicate, simile alla lira.",
+    "esempio": "Il museo espone una cetra decorata di grande valore.",
+    "etimologia": "Dal latino *cithara*, dal greco *kithára*."
+  },
+  "chela": {
+    "parola": "chela",
+    "categoria": "sostantivo femminile",
+    "definizione": "Pinza articolata di granchi, aragoste e scorpioni, usata per afferrare e difendersi.",
+    "esempio": "Il granchio ha alzato la chela per difendersi.",
+    "etimologia": "Dal greco *chēlḗ* 'unghia, artiglio'."
+  },
+  "chele": {
+    "parola": "chele",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *chela*: le pinze di crostacei e scorpioni.",
+    "esempio": "L'aragosta muoveva lentamente le chele nella vasca."
+  },
+  "chili": {
+    "parola": "chili",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *chilo*: chilogrammi.",
+    "esempio": "Ho comprato due chili di arance al mercato."
+  },
+  "chilo": {
+    "parola": "chilo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Forma breve di *chilogrammo*, unità di misura del peso pari a mille grammi.",
+    "esempio": "Il fruttivendolo mi ha dato un chilo di pomodori.",
+    "etimologia": "Dal francese *kilo*, dal greco *chílioi* 'mille'."
+  },
+  "cicca": {
+    "parola": "cicca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Nel parlato, gomma da masticare; anche mozzicone di sigaretta.",
+    "esempio": "Non buttare la cicca per terra, usa il cestino."
+  },
+  "cicli": {
+    "parola": "cicli",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *ciclo*: serie di fasi che si ripetono.",
+    "esempio": "Le stagioni seguono cicli regolari."
+  },
+  "ciclo": {
+    "parola": "ciclo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Serie di fasi che si ripetono con regolarità; anche serie di lezioni, incontri o opere collegate.",
+    "esempio": "A scuola abbiamo studiato il ciclo dell'acqua.",
+    "etimologia": "Dal latino tardo *cyclus*, dal greco *kýklos* 'cerchio'."
+  },
+  "cieca": {
+    "parola": "cieca",
+    "categoria": "aggettivo",
+    "definizione": "Femminile di *cieco*: che non vede.",
+    "esempio": "La signora cieca attraversa la strada con il suo cane guida."
+  },
+  "cieco": {
+    "parola": "cieco",
+    "categoria": "aggettivo e sostantivo maschile",
+    "definizione": "Che non vede, privo della vista; in senso figurato, incapace di capire o di giudicare.",
+    "esempio": "Il cane guida accompagna ovunque il suo padrone cieco.",
+    "etimologia": "Dal latino *caecus*."
+  },
+  "cieli": {
+    "parola": "cieli",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *cielo*.",
+    "esempio": "D'inverno i cieli di montagna sono limpidissimi."
+  },
+  "cielo": {
+    "parola": "cielo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Spazio sopra la Terra in cui si vedono il sole, le nuvole e le stelle.",
+    "esempio": "Stanotte il cielo è pieno di stelle.",
+    "etimologia": "Dal latino *caelum*."
+  },
+  "cifra": {
+    "parola": "cifra",
+    "categoria": "sostantivo femminile",
+    "definizione": "Segno grafico che rappresenta un numero; anche somma di denaro.",
+    "esempio": "Scrivi la cifra esatta sul modulo.",
+    "etimologia": "Dal latino medievale *cifra*, dall'arabo *ṣifr* 'zero, vuoto'."
+  },
+  "cifre": {
+    "parola": "cifre",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *cifra*: segni numerici; anche dati, numeri.",
+    "esempio": "Il numero mille è formato da quattro cifre."
+  },
+  "cigli": {
+    "parola": "cigli",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *ciglio* nel senso di bordo, margine; per i peli degli occhi si usa di solito *ciglia*.",
+    "esempio": "Lungo i cigli della strada crescono papaveri rossi."
+  },
+  "cigni": {
+    "parola": "cigni",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *cigno*.",
+    "esempio": "Sul lago nuotano due cigni bianchi."
+  },
+  "cigno": {
+    "parola": "cigno",
+    "categoria": "sostantivo maschile",
+    "definizione": "Grande uccello acquatico dal collo lungo e sinuoso, di solito con piume bianche.",
+    "esempio": "Il cigno scivolava elegante sull'acqua.",
+    "etimologia": "Dal latino *cygnus*, dal greco *kýknos*."
+  },
+  "cinta": {
+    "parola": "cinta",
+    "categoria": "sostantivo femminile",
+    "definizione": "Cerchia di mura che circonda una città o un luogo; anche cintura.",
+    "esempio": "Il centro storico è ancora protetto dalla cinta muraria.",
+    "etimologia": "Dal latino *cincta*, participio di *cingere* 'circondare'."
+  },
+  "circa": {
+    "parola": "circa",
+    "categoria": "avverbio",
+    "definizione": "Più o meno, pressappoco; come preposizione, riguardo a.",
+    "esempio": "Ci vogliono circa dieci minuti per arrivare a scuola.",
+    "etimologia": "Dal latino *circa* 'intorno'."
+  },
+  "circo": {
+    "parola": "circo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Spettacolo con acrobati, giocolieri e clown, spesso sotto un grande tendone; nell'antica Roma, arena per le corse dei carri.",
+    "esempio": "Domenica andiamo al circo a vedere gli acrobati.",
+    "etimologia": "Dal latino *circus* 'cerchio'."
+  },
+  "citta": {
+    "parola": "città",
+    "categoria": "sostantivo femminile invariabile",
+    "definizione": "Centro abitato grande e importante, con molte case, strade, negozi e servizi.",
+    "esempio": "La mia città ha un bellissimo parco vicino al fiume.",
+    "etimologia": "Dal latino *civitas, civitatis*."
+  },
+  "ciuco": {
+    "parola": "ciuco",
+    "categoria": "sostantivo maschile",
+    "definizione": "Nel parlato toscano, asino; in senso figurato, persona testarda o poco studiosa.",
+    "esempio": "Il ciuco portava sulla schiena le ceste piene d'uva."
+  },
+  "clero": {
+    "parola": "clero",
+    "categoria": "sostantivo maschile",
+    "definizione": "Insieme dei sacerdoti e dei religiosi di una Chiesa.",
+    "esempio": "Il clero locale ha organizzato una festa per la comunità.",
+    "etimologia": "Dal latino tardo *clerus*, dal greco *klêros*."
+  },
+  "clima": {
+    "parola": "clima",
+    "categoria": "sostantivo maschile",
+    "definizione": "Insieme delle condizioni del tempo atmosferico tipiche di una zona; anche atmosfera di un ambiente o di un periodo.",
+    "esempio": "Il clima della Sicilia è mite anche d'inverno.",
+    "etimologia": "Dal greco *klíma* 'inclinazione', attraverso il latino."
+  },
+  "climi": {
+    "parola": "climi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *clima*.",
+    "esempio": "Nel mondo esistono climi molto diversi tra loro."
+  },
+  "clone": {
+    "parola": "clone",
+    "categoria": "sostantivo maschile",
+    "definizione": "Organismo o cellula con lo stesso patrimonio genetico di un altro; in senso figurato, copia identica.",
+    "esempio": "La pecora Dolly fu il primo clone di un mammifero adulto.",
+    "etimologia": "Dall'inglese *clone*, dal greco *klṓn* 'germoglio'."
+  },
+  "cloni": {
+    "parola": "cloni",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *clone*: copie identiche.",
+    "esempio": "Quel videogioco famoso ha molti cloni meno riusciti."
+  },
+  "cloro": {
+    "parola": "cloro",
+    "categoria": "sostantivo maschile",
+    "definizione": "Elemento chimico gassoso di colore giallo-verde, usato per disinfettare l'acqua, ad esempio delle piscine.",
+    "esempio": "L'acqua della piscina sa di cloro.",
+    "etimologia": "Dal greco *chlōrós* 'verde chiaro'."
+  },
+  "cobra": {
+    "parola": "cobra",
+    "categoria": "sostantivo maschile invariabile",
+    "definizione": "Serpente velenoso dell'Asia e dell'Africa che, quando si sente minacciato, allarga il collo a forma di cappuccio.",
+    "esempio": "Nel documentario un cobra si alzava minaccioso.",
+    "etimologia": "Dal portoghese *cobra* 'serpente', dal latino *colubra*."
+  },
+  "cocci": {
+    "parola": "cocci",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *coccio*: frammenti di un oggetto rotto di terracotta, vetro o ceramica.",
+    "esempio": "Ho raccolto con attenzione i cocci del vaso caduto."
+  },
+  "cocco": {
+    "parola": "cocco",
+    "categoria": "sostantivo maschile",
+    "definizione": "Palma tropicale e il suo grosso frutto, con polpa bianca e un liquido dolce; familiare, il preferito di qualcuno.",
+    "esempio": "Il gelato al cocco è il mio preferito."
+  },
+  "coeso": {
+    "parola": "coeso",
+    "categoria": "aggettivo",
+    "definizione": "Unito e compatto, con parti che stanno bene insieme.",
+    "esempio": "Il gruppo di amici è rimasto coeso anche dopo la scuola.",
+    "etimologia": "Dal latino *cohaesus*, participio di *cohaerere* 'stare unito'."
+  },
+  "colla": {
+    "parola": "colla",
+    "categoria": "sostantivo femminile",
+    "definizione": "Sostanza adesiva usata per attaccare insieme carta, legno o altri materiali.",
+    "esempio": "Ho attaccato le foto sull'album con la colla.",
+    "etimologia": "Dal greco *kólla*, attraverso il latino popolare."
+  },
+  "colle": {
+    "parola": "colle",
+    "categoria": "sostantivo maschile",
+    "definizione": "Rilievo del terreno poco elevato, collina; anche valico di montagna.",
+    "esempio": "Dalla cima del colle si vede tutto il paese.",
+    "etimologia": "Dal latino *collis*."
+  },
+  "colli": {
+    "parola": "colli",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *colle* (colline) e di *collo* (parte del corpo; anche pacchi da spedire).",
+    "esempio": "I colli toscani sono coperti di vigneti."
+  },
+  "collo": {
+    "parola": "collo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Parte del corpo che unisce la testa al tronco; anche parte stretta e allungata di una bottiglia.",
+    "esempio": "D'inverno porto una sciarpa intorno al collo.",
+    "etimologia": "Dal latino *collum*."
+  },
+  "colme": {
+    "parola": "colme",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale femminile di *colmo*: piene fino all'orlo.",
+    "esempio": "Le tazze erano colme di cioccolata calda."
+  },
+  "colmo": {
+    "parola": "colmò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *colmare*: riempì fino all'orlo; anche eliminò una mancanza.",
+    "esempio": "Il cameriere colmò i bicchieri di succo d'arancia."
+  },
+  "colpo": {
+    "parola": "colpo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Urto improvviso e forte; anche rumore secco o avvenimento inatteso.",
+    "esempio": "Ho sentito un colpo alla porta e sono andato ad aprire.",
+    "etimologia": "Dal latino popolare *colupus*, dal greco *kólaphos* 'schiaffo'."
+  },
+  "colte": {
+    "parola": "colte",
+    "categoria": "aggettivo e participio passato",
+    "definizione": "Femminile plurale di *colto*: istruite; anche raccolte, participio di *cogliere*.",
+    "esempio": "Le mele colte stamattina sono dolcissime."
+  },
+  "colto": {
+    "parola": "colto",
+    "categoria": "aggettivo e participio passato",
+    "definizione": "Che ha una vasta cultura, istruito; anche participio passato di *cogliere*.",
+    "esempio": "Il professore è un uomo colto e gentile.",
+    "etimologia": "Nel senso di istruito, dal latino *cultus*, participio di *colere* 'coltivare'."
+  },
+  "comma": {
+    "parola": "comma",
+    "categoria": "sostantivo maschile",
+    "definizione": "Ciascuna delle parti in cui è diviso un articolo di legge.",
+    "esempio": "Il secondo comma dell'articolo spiega le eccezioni.",
+    "etimologia": "Dal greco *kómma* 'pezzo tagliato', attraverso il latino."
+  },
+  "commi": {
+    "parola": "commi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *comma*.",
+    "esempio": "L'articolo del regolamento è diviso in tre commi."
+  },
+  "conca": {
+    "parola": "conca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Recipiente largo e basso, un tempo usato per il bucato; anche avvallamento del terreno circondato da alture.",
+    "esempio": "Il paese sorge in una conca circondata dai monti.",
+    "etimologia": "Dal latino *concha* 'conchiglia', dal greco *kónchē*."
+  },
+  "conio": {
+    "parola": "coniò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *coniare*: produsse monete; in senso figurato, inventò una parola o un'espressione.",
+    "esempio": "Lo scrittore coniò una parola nuova per il suo romanzo."
+  },
+  "conte": {
+    "parola": "conte",
+    "categoria": "sostantivo maschile",
+    "definizione": "Titolo nobiliare, inferiore a quello di marchese; la persona che lo possiede.",
+    "esempio": "Il conte abitava in un castello sulla collina.",
+    "etimologia": "Dal latino *comes, comitis* 'compagno'."
+  },
+  "conti": {
+    "parola": "conti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *conto* (calcoli, somme da pagare) e di *conte* (nobili).",
+    "esempio": "I conti tornano: abbiamo speso quanto previsto."
+  },
+  "conto": {
+    "parola": "contò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *contare*: calcolò una quantità; anche ebbe importanza.",
+    "esempio": "Il bambino contò fino a dieci e poi andò a cercare gli amici."
+  },
+  "copia": {
+    "parola": "copia",
+    "categoria": "sostantivo femminile",
+    "definizione": "Riproduzione uguale a un originale; anche ciascun esemplare di un libro o di un giornale.",
+    "esempio": "Fai una copia del documento prima di spedirlo.",
+    "etimologia": "Dal latino *copia* 'abbondanza'."
+  },
+  "copie": {
+    "parola": "copie",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *copia*: riproduzioni; esemplari di un libro o giornale.",
+    "esempio": "La libreria ha venduto mille copie del nuovo romanzo."
+  },
+  "coppa": {
+    "parola": "coppa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Bicchiere largo con il piede; trofeo dato ai vincitori di una gara; anche un tipo di salume.",
+    "esempio": "Ho mangiato una coppa di gelato alla fragola.",
+    "etimologia": "Dal latino tardo *cuppa*."
+  },
+  "coppe": {
+    "parola": "coppe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *coppa*: bicchieri larghi; trofei; anche un seme delle carte italiane.",
+    "esempio": "In vetrina ci sono le coppe vinte dalla squadra."
+  },
+  "corda": {
+    "parola": "corda",
+    "categoria": "sostantivo femminile",
+    "definizione": "Insieme di fili intrecciati, lungo e resistente, usato per legare o tirare; anche filo teso di uno strumento musicale.",
+    "esempio": "Abbiamo legato la barca al molo con una corda.",
+    "etimologia": "Dal latino *chorda*, dal greco *chordḗ* 'budello'."
+  },
+  "corde": {
+    "parola": "corde",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *corda*.",
+    "esempio": "La chitarra classica ha sei corde."
+  },
+  "corni": {
+    "parola": "corni",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *corno*, usato per gli strumenti musicali e gli amuleti; per gli animali si dice di solito *corna*.",
+    "esempio": "Nell'orchestra suonano quattro corni."
+  },
+  "corno": {
+    "parola": "corno",
+    "categoria": "sostantivo maschile",
+    "definizione": "Formazione dura e appuntita sulla testa di alcuni animali; anche strumento musicale a fiato in ottone.",
+    "esempio": "Il rinoceronte ha un grosso corno sul muso.",
+    "etimologia": "Dal latino *cornu*."
+  },
+  "corpi": {
+    "parola": "corpi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *corpo*.",
+    "esempio": "I corpi celesti si muovono nello spazio."
+  },
+  "corpo": {
+    "parola": "corpo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Insieme delle parti che formano un essere vivente; anche qualunque oggetto materiale.",
+    "esempio": "Fare sport fa bene al corpo e alla mente.",
+    "etimologia": "Dal latino *corpus*."
+  },
+  "corsa": {
+    "parola": "corsa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Andatura veloce a passi rapidi; anche gara di velocità o singolo viaggio di un mezzo pubblico.",
+    "esempio": "Ho fatto una corsa per prendere l'autobus.",
+    "etimologia": "Da *corso*, participio passato di *correre*."
+  },
+  "corsi": {
+    "parola": "corsi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *corso*; anche prima persona singolare del passato remoto di *correre*.",
+    "esempio": "Quest'anno ho seguito due corsi di lingua."
+  },
+  "corso": {
+    "parola": "corso",
+    "categoria": "sostantivo maschile",
+    "definizione": "Svolgimento, percorso; serie di lezioni; anche strada principale di una città.",
+    "esempio": "Mi sono iscritta a un corso di nuoto.",
+    "etimologia": "Dal latino *cursus*."
+  },
+  "corte": {
+    "parola": "corte",
+    "categoria": "sostantivo femminile",
+    "definizione": "Cortile; insieme delle persone che vivono intorno a un sovrano; anche tribunale.",
+    "esempio": "Il re riunì tutta la corte nel grande salone.",
+    "etimologia": "Dal latino *cohors, cohortis* 'recinto'."
+  },
+  "corti": {
+    "parola": "corti",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale di *corto*: brevi; anche plurale di *corte*.",
+    "esempio": "D'estate porto i pantaloni corti."
+  },
+  "corto": {
+    "parola": "corto",
+    "categoria": "aggettivo",
+    "definizione": "Di lunghezza o durata ridotta, breve.",
+    "esempio": "Il film era corto ma molto divertente.",
+    "etimologia": "Dal latino *curtus* 'mozzo'."
+  },
+  "corvi": {
+    "parola": "corvi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *corvo*.",
+    "esempio": "Nel campo arato si posano i corvi."
+  },
+  "corvo": {
+    "parola": "corvo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Uccello dal piumaggio tutto nero e dal becco robusto, noto per la sua intelligenza.",
+    "esempio": "Un corvo gracchiava sul ramo del noce.",
+    "etimologia": "Dal latino *corvus*."
+  },
+  "cosce": {
+    "parola": "cosce",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *coscia*: parte della gamba tra l'anca e il ginocchio.",
+    "esempio": "Per pranzo abbiamo cucinato cosce di pollo al forno."
+  },
+  "cosmo": {
+    "parola": "cosmo",
+    "categoria": "sostantivo maschile",
+    "definizione": "L'universo, visto come un insieme ordinato di stelle, pianeti e galassie.",
+    "esempio": "Gli astronomi studiano i segreti del cosmo.",
+    "etimologia": "Dal greco *kósmos* 'ordine, mondo'."
+  },
+  "costa": {
+    "parola": "costa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Zona di terra lungo il mare; anche costola, o lato di un oggetto.",
+    "esempio": "Abbiamo passato le vacanze sulla costa ligure.",
+    "etimologia": "Dal latino *costa* 'costola, fianco'."
+  },
+  "coste": {
+    "parola": "coste",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *costa*: tratti di terra lungo il mare.",
+    "esempio": "Le coste della Sardegna hanno acque limpidissime."
+  },
+  "costi": {
+    "parola": "costi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *costo*: spese, prezzi da pagare.",
+    "esempio": "Quest'anno i costi del viaggio sono aumentati."
+  },
+  "costo": {
+    "parola": "costò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *costare*: ebbe un certo prezzo; anche richiese fatica.",
+    "esempio": "Quella bicicletta costò molto, ma durò vent'anni."
+  },
+  "cotta": {
+    "parola": "cotta",
+    "categoria": "aggettivo e sostantivo femminile",
+    "definizione": "Femminile di *cotto*: preparata con il calore; nel parlato, innamoramento improvviso e passeggero.",
+    "esempio": "La pasta è cotta: scolala subito!"
+  },
+  "cotti": {
+    "parola": "cotti",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale maschile di *cotto*: preparati con il calore.",
+    "esempio": "Gli spinaci cotti sono buoni con un filo d'olio."
+  },
+  "cotto": {
+    "parola": "cotto",
+    "categoria": "participio passato e sostantivo maschile",
+    "definizione": "Participio passato di *cuocere*: preparato con il calore; come sostantivo, mattone di terracotta o prosciutto cotto.",
+    "esempio": "Vorrei un panino con prosciutto cotto e formaggio.",
+    "etimologia": "Dal latino *coctus*, participio di *coquere* 'cuocere'."
+  },
+  "cozza": {
+    "parola": "cozza",
+    "categoria": "sostantivo femminile",
+    "definizione": "Mollusco marino commestibile con conchiglia scura a due valve, detto anche mitilo.",
+    "esempio": "Ho trovato una cozza attaccata allo scoglio."
+  },
+  "cozze": {
+    "parola": "cozze",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *cozza*: molluschi marini commestibili.",
+    "esempio": "La zuppa di cozze è un piatto tipico di molte città di mare."
+  },
+  "crema": {
+    "parola": "crema",
+    "categoria": "sostantivo femminile",
+    "definizione": "Preparato dolce e denso a base di latte, uova e zucchero; anche prodotto cosmetico da spalmare sulla pelle.",
+    "esempio": "La torta è farcita con crema e fragole.",
+    "etimologia": "Dal francese *crème*."
+  },
+  "creme": {
+    "parola": "creme",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *crema*.",
+    "esempio": "In farmacia vendono creme solari per bambini."
+  },
+  "crepe": {
+    "parola": "crepe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *crepa*: fenditure, spaccature in un muro o in una superficie.",
+    "esempio": "Il vecchio muro del giardino è pieno di crepe."
+  },
+  "creta": {
+    "parola": "creta",
+    "categoria": "sostantivo femminile",
+    "definizione": "Argilla morbida e plastica usata per modellare vasi e statue.",
+    "esempio": "A scuola abbiamo modellato un vaso di creta.",
+    "etimologia": "Dal latino *creta*."
+  },
+  "crete": {
+    "parola": "crete",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *creta*: argille; anche terreni argillosi.",
+    "esempio": "Lo scultore conserva le crete in sacchetti umidi."
+  },
+  "crine": {
+    "parola": "crine",
+    "categoria": "sostantivo maschile",
+    "definizione": "Pelo lungo e robusto della criniera e della coda del cavallo.",
+    "esempio": "L'archetto del violino è fatto con crine di cavallo.",
+    "etimologia": "Dal latino *crinis* 'capello'."
+  },
+  "crini": {
+    "parola": "crini",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *crine*: peli lunghi del cavallo.",
+    "esempio": "Il cavallo correva con i crini al vento."
+  },
+  "crisi": {
+    "parola": "crisi",
+    "categoria": "sostantivo femminile invariabile",
+    "definizione": "Momento difficile di cambiamento o di difficoltà; anche attacco improvviso di un disturbo.",
+    "esempio": "Durante la crisi economica molti negozi hanno chiuso.",
+    "etimologia": "Dal greco *krísis* 'scelta, decisione'."
+  },
+  "croce": {
+    "parola": "croce",
+    "categoria": "sostantivo femminile",
+    "definizione": "Figura formata da due linee che si incrociano; anche simbolo del cristianesimo.",
+    "esempio": "Segna con una croce la risposta giusta.",
+    "etimologia": "Dal latino *crux, crucis*."
+  },
+  "croci": {
+    "parola": "croci",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *croce*.",
+    "esempio": "Sulla mappa del tesoro c'erano tre croci rosse."
+  },
+  "crude": {
+    "parola": "crude",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale femminile di *crudo*: non cotte.",
+    "esempio": "Le carote crude sono croccanti e sane."
+  },
+  "crudi": {
+    "parola": "crudi",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale maschile di *crudo*: non cotti.",
+    "esempio": "I pomodori crudi sono ottimi in insalata."
+  },
+  "crudo": {
+    "parola": "crudo",
+    "categoria": "aggettivo",
+    "definizione": "Non cotto; in senso figurato, duro, senza delicatezza.",
+    "esempio": "Il prosciutto crudo di Parma è famoso in tutto il mondo.",
+    "etimologia": "Dal latino *crudus*."
+  },
+  "cruna": {
+    "parola": "cruna",
+    "categoria": "sostantivo femminile",
+    "definizione": "Piccolo foro dell'ago in cui si infila il filo.",
+    "esempio": "La nonna infila il filo nella cruna dell'ago senza occhiali."
+  },
+  "culla": {
+    "parola": "culla",
+    "categoria": "sostantivo femminile",
+    "definizione": "Lettino per neonati, spesso a dondolo; in senso figurato, luogo d'origine di qualcosa.",
+    "esempio": "Il neonato dorme tranquillo nella culla."
+  },
+  "culle": {
+    "parola": "culle",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *culla*.",
+    "esempio": "Nel reparto maternità c'erano tante culle in fila."
+  },
+  "culmo": {
+    "parola": "culmo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Fusto cavo e diviso da nodi tipico delle graminacee, come il grano e il bambù.",
+    "esempio": "Il culmo del grano si piega sotto il peso della spiga.",
+    "etimologia": "Dal latino *culmus* 'stelo'."
+  },
+  "culti": {
+    "parola": "culti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *culto*: forme di venerazione religiosa.",
+    "esempio": "Nell'antichità esistevano culti dedicati a molte divinità."
+  },
+  "culto": {
+    "parola": "culto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Insieme di riti con cui si onora una divinità; anche ammirazione profonda per qualcosa.",
+    "esempio": "Quel vecchio film è diventato un vero oggetto di culto.",
+    "etimologia": "Dal latino *cultus*."
+  },
+  "cunei": {
+    "parola": "cunei",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *cuneo*.",
+    "esempio": "Il falegname ha usato due cunei per spaccare il tronco."
+  },
+  "cuneo": {
+    "parola": "cuneo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Oggetto di legno o metallo a forma di prisma triangolare, usato per spaccare, sollevare o bloccare.",
+    "esempio": "Ho messo un cuneo sotto la porta per tenerla aperta.",
+    "etimologia": "Dal latino *cuneus*."
+  },
+  "cuoca": {
+    "parola": "cuoca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Femminile di *cuoco*: donna che cucina per mestiere o per passione.",
+    "esempio": "La cuoca della mensa prepara un'ottima lasagna."
+  },
+  "cuoco": {
+    "parola": "cuoco",
+    "categoria": "sostantivo maschile",
+    "definizione": "Persona che cucina per mestiere o per passione.",
+    "esempio": "Il cuoco del ristorante ci ha salutati dalla cucina.",
+    "etimologia": "Dal latino *cocus*, da *coquere* 'cuocere'."
+  },
+  "cuoio": {
+    "parola": "cuoio",
+    "categoria": "sostantivo maschile",
+    "definizione": "Pelle di animale conciata, usata per scarpe, borse e cinture.",
+    "esempio": "Mio padre ha una borsa di cuoio marrone.",
+    "etimologia": "Dal latino *corium* 'pelle'."
+  },
+  "cuore": {
+    "parola": "cuore",
+    "categoria": "sostantivo maschile",
+    "definizione": "Organo muscolare che pompa il sangue nel corpo; in senso figurato, sede dei sentimenti, o centro di qualcosa.",
+    "esempio": "Ti ringrazio di cuore per il bel regalo.",
+    "etimologia": "Dal latino *cor, cordis*."
+  },
+  "cuori": {
+    "parola": "cuori",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *cuore*; anche uno dei semi delle carte francesi.",
+    "esempio": "Il bambino ha disegnato tanti cuori rossi sul biglietto."
+  },
+  "curva": {
+    "parola": "curva",
+    "categoria": "sostantivo femminile",
+    "definizione": "Linea o tratto di strada che cambia direzione; nello stadio, settore dietro la porta.",
+    "esempio": "Rallenta prima della curva, la strada è bagnata.",
+    "etimologia": "Dal latino *curvus* 'curvo'."
+  },
+  "curve": {
+    "parola": "curve",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *curva*.",
+    "esempio": "La strada di montagna è piena di curve."
+  },
+  "curvo": {
+    "parola": "curvò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *curvare*: piegò ad arco; anche cambiò direzione.",
+    "esempio": "Il ciclista curvò a destra all'incrocio."
+  },
+  "daino": {
+    "parola": "daino",
+    "categoria": "sostantivo maschile",
+    "definizione": "Mammifero ruminante simile al cervo ma più piccolo, con mantello maculato e corna appiattite.",
+    "esempio": "Nel parco un daino brucava l'erba tranquillo."
+  },
+  "dalia": {
+    "parola": "dalia",
+    "categoria": "sostantivo femminile",
+    "definizione": "Pianta ornamentale con grandi fiori dai colori vivaci.",
+    "esempio": "La nonna ha piantato una dalia rossa vicino al cancello.",
+    "etimologia": "Dal nome del botanico svedese Anders Dahl."
+  },
+  "danni": {
+    "parola": "danni",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *danno*: guasti, perdite, effetti negativi.",
+    "esempio": "La grandine ha causato danni alle automobili."
+  },
+  "danno": {
+    "parola": "dannò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *dannare*: condannò alle pene eterne; in senso figurato, tormentò.",
+    "esempio": "Quel problema di matematica lo dannò per tutta la sera."
+  },
+  "danza": {
+    "parola": "danza",
+    "categoria": "sostantivo femminile",
+    "definizione": "Insieme di movimenti del corpo eseguiti a ritmo di musica; ballo.",
+    "esempio": "Mia figlia frequenta un corso di danza classica.",
+    "etimologia": "Dal francese antico *danse*."
+  },
+  "danze": {
+    "parola": "danze",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *danza*: balli.",
+    "esempio": "Alla festa del paese le danze sono durate fino a tardi."
+  },
+  "dardi": {
+    "parola": "dardi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *dardo*: frecce.",
+    "esempio": "Gli arcieri scagliarono i dardi verso il bersaglio."
+  },
+  "dardo": {
+    "parola": "dardo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Freccia scagliata con l'arco o lanciata a mano.",
+    "esempio": "Il dardo colpì il centro del bersaglio."
+  },
+  "dazio": {
+    "parola": "dazio",
+    "categoria": "sostantivo maschile",
+    "definizione": "Tassa da pagare sulle merci che entrano o escono da un Paese.",
+    "esempio": "Il governo ha aumentato il dazio sui prodotti importati.",
+    "etimologia": "Dal latino *datio* 'il dare'."
+  },
+  "degna": {
+    "parola": "degna",
+    "categoria": "aggettivo",
+    "definizione": "Femminile di *degno*: che merita qualcosa.",
+    "esempio": "La sua idea è degna di attenzione."
+  },
+  "degni": {
+    "parola": "degni",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale maschile di *degno*: meritevoli.",
+    "esempio": "Siete degni della nostra fiducia, ragazzi."
+  },
+  "degno": {
+    "parola": "degnò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *degnare*: considerò meritevole; con *degnarsi*, accettò di fare qualcosa con aria di superiorità.",
+    "esempio": "Il gatto non degnò di uno sguardo la ciotola nuova."
+  },
+  "delta": {
+    "parola": "delta",
+    "categoria": "sostantivo maschile",
+    "definizione": "Quarta lettera dell'alfabeto greco; anche foce di un fiume divisa in più rami, a forma di triangolo.",
+    "esempio": "Il delta del Po è ricco di uccelli.",
+    "etimologia": "Dal greco *délta*, nome della lettera."
+  },
+  "densa": {
+    "parola": "densa",
+    "categoria": "aggettivo",
+    "definizione": "Femminile di *denso*: compatta, spessa.",
+    "esempio": "Una nebbia densa copriva la pianura."
+  },
+  "denso": {
+    "parola": "denso",
+    "categoria": "aggettivo",
+    "definizione": "Compatto, spesso, poco fluido; anche pieno, ricco di qualcosa.",
+    "esempio": "Il miele è più denso dell'acqua.",
+    "etimologia": "Dal latino *densus*."
+  },
+  "dente": {
+    "parola": "dente",
+    "categoria": "sostantivo maschile",
+    "definizione": "Ciascuno degli organi duri e bianchi della bocca che servono a mordere e masticare.",
+    "esempio": "Al bambino è caduto il primo dente.",
+    "etimologia": "Dal latino *dens, dentis*."
+  },
+  "denti": {
+    "parola": "denti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *dente*.",
+    "esempio": "Lavati i denti prima di andare a letto."
+  },
+  "desco": {
+    "parola": "desco",
+    "categoria": "sostantivo maschile",
+    "definizione": "Termine letterario: tavola apparecchiata per il pasto.",
+    "esempio": "La famiglia si riunì intorno al desco per la cena di Natale.",
+    "etimologia": "Dal latino *discus* 'disco, piatto'."
+  },
+  "detto": {
+    "parola": "dettò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *dettare*: pronunciò parole perché qualcuno le scrivesse; anche impose.",
+    "esempio": "La maestra dettò una poesia agli alunni."
+  },
+  "diari": {
+    "parola": "diari",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *diario*: quaderni in cui si annotano fatti e pensieri giorno per giorno.",
+    "esempio": "Mia zia conserva tutti i diari della sua giovinezza."
+  },
+  "dieci": {
+    "parola": "dieci",
+    "categoria": "aggettivo numerale",
+    "definizione": "Numero che segue il nove e precede l'undici.",
+    "esempio": "Ho dieci matite colorate nell'astuccio.",
+    "etimologia": "Dal latino *decem*."
+  },
+  "dieta": {
+    "parola": "dieta",
+    "categoria": "sostantivo femminile",
+    "definizione": "Insieme dei cibi che si mangiano abitualmente; anche regime alimentare controllato per motivi di salute.",
+    "esempio": "La dieta mediterranea è ricca di verdura e olio d'oliva.",
+    "etimologia": "Dal greco *díaita* 'modo di vivere'."
+  },
+  "diete": {
+    "parola": "diete",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *dieta*: regimi alimentari.",
+    "esempio": "Il medico sconsiglia le diete troppo rigide."
+  },
+  "dighe": {
+    "parola": "dighe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *diga*: grandi sbarramenti che trattengono l'acqua di fiumi o laghi.",
+    "esempio": "Le dighe trattengono l'acqua dei fiumi per produrre energia."
+  },
+  "diodo": {
+    "parola": "diodo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Componente elettronico che lascia passare la corrente in una sola direzione.",
+    "esempio": "Ogni lampadina a LED contiene un diodo che emette luce.",
+    "etimologia": "Dall'inglese *diode*, dal greco *di-* 'due' e *hodós* 'via'."
+  },
+  "disco": {
+    "parola": "disco",
+    "categoria": "sostantivo maschile",
+    "definizione": "Oggetto piatto e circolare; anche supporto su cui si registra musica o dati.",
+    "esempio": "Il nonno ascolta un vecchio disco di musica jazz.",
+    "etimologia": "Dal latino *discus*, dal greco *dískos*."
+  },
+  "ditta": {
+    "parola": "ditta",
+    "categoria": "sostantivo femminile",
+    "definizione": "Impresa commerciale o industriale; azienda.",
+    "esempio": "Mio fratello lavora in una ditta di trasporti."
+  },
+  "ditte": {
+    "parola": "ditte",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *ditta*: aziende.",
+    "esempio": "Al bando hanno partecipato molte ditte della zona."
+  },
+  "docce": {
+    "parola": "docce",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *doccia*: getti d'acqua per lavarsi e i luoghi dove si fanno.",
+    "esempio": "La palestra ha docce sempre pulite."
+  },
+  "dogma": {
+    "parola": "dogma",
+    "categoria": "sostantivo maschile",
+    "definizione": "Verità considerata indiscutibile, soprattutto in campo religioso; principio accettato senza critiche.",
+    "esempio": "Per lui la puntualità è un dogma.",
+    "etimologia": "Dal greco *dógma* 'opinione, decreto'."
+  },
+  "dogmi": {
+    "parola": "dogmi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *dogma*.",
+    "esempio": "La scienza mette in discussione anche i dogmi più antichi."
+  },
+  "dolce": {
+    "parola": "dolce",
+    "categoria": "aggettivo e sostantivo maschile",
+    "definizione": "Che ha il sapore dello zucchero o del miele; anche gentile, delicato. Come sostantivo, dessert.",
+    "esempio": "Per il compleanno la mamma ha preparato un dolce al cioccolato.",
+    "etimologia": "Dal latino *dulcis*."
+  },
+  "dolci": {
+    "parola": "dolci",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *dolce*: dessert, pasticcini; anche aggettivo plurale.",
+    "esempio": "In pasticceria ci sono dolci di ogni tipo."
+  },
+  "donna": {
+    "parola": "donna",
+    "categoria": "sostantivo femminile",
+    "definizione": "Essere umano adulto di sesso femminile.",
+    "esempio": "Quella donna è la nuova direttrice della biblioteca.",
+    "etimologia": "Dal latino *domina* 'padrona'."
+  },
+  "donne": {
+    "parola": "donne",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *donna*.",
+    "esempio": "Le donne del quartiere hanno organizzato la festa."
+  },
+  "doppi": {
+    "parola": "doppi",
+    "categoria": "aggettivo e sostantivo maschile plurale",
+    "definizione": "Plurale di *doppio*: due volte tanto; nel tennis, partite giocate in coppia.",
+    "esempio": "Nel torneo di tennis si giocano anche i doppi misti."
+  },
+  "dorsi": {
+    "parola": "dorsi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *dorso*.",
+    "esempio": "I dorsi dei libri sulla mensola sono tutti colorati."
+  },
+  "dorso": {
+    "parola": "dorso",
+    "categoria": "sostantivo maschile",
+    "definizione": "Schiena; parte esterna o posteriore di un oggetto, come il dorso di un libro; anche stile di nuoto.",
+    "esempio": "Il titolo è scritto sul dorso del libro.",
+    "etimologia": "Dal latino *dorsum*."
+  },
+  "dossi": {
+    "parola": "dossi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *dosso*: piccoli rilievi del terreno o della strada.",
+    "esempio": "Davanti alla scuola ci sono dossi per far rallentare le auto."
+  },
+  "dosso": {
+    "parola": "dosso",
+    "categoria": "sostantivo maschile",
+    "definizione": "Piccolo rilievo del terreno o della strada. *Di dosso*: di sopra, dalla persona.",
+    "esempio": "L'auto ha rallentato prima del dosso.",
+    "etimologia": "Dal latino *dossum*, variante di *dorsum*."
+  },
+  "dotto": {
+    "parola": "dotto",
+    "categoria": "aggettivo e sostantivo maschile",
+    "definizione": "Molto istruito, colto; in anatomia, canale del corpo che trasporta liquidi.",
+    "esempio": "Il dotto professore rispose a tutte le domande.",
+    "etimologia": "Dal latino *doctus*."
+  },
+  "drago": {
+    "parola": "dragò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *dragare*: ripulì il fondo di un porto, fiume o canale con una draga.",
+    "esempio": "La ditta dragò il porto per far entrare le navi più grandi."
+  },
+  "drone": {
+    "parola": "drone",
+    "categoria": "sostantivo maschile",
+    "definizione": "Piccolo velivolo senza pilota a bordo, comandato a distanza.",
+    "esempio": "Abbiamo filmato la spiaggia dall'alto con un drone.",
+    "etimologia": "Dall'inglese *drone* 'fuco, ronzio'."
+  },
+  "droni": {
+    "parola": "droni",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *drone*.",
+    "esempio": "Durante lo spettacolo i droni illuminati disegnavano figure nel cielo."
+  },
+  "drupa": {
+    "parola": "drupa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Frutto carnoso con un solo seme chiuso in un nocciolo duro, come pesca, ciliegia e oliva.",
+    "esempio": "L'oliva è una drupa ricca di olio.",
+    "etimologia": "Dal latino *drupa*."
+  },
+  "drupe": {
+    "parola": "drupe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *drupa*: frutti con nocciolo.",
+    "esempio": "Ciliegie e albicocche sono drupe."
+  },
+  "dubbi": {
+    "parola": "dubbi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *dubbio*: incertezze.",
+    "esempio": "Se hai dubbi, chiedi pure all'insegnante."
+  },
+  "duomi": {
+    "parola": "duomi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *duomo*.",
+    "esempio": "In Italia ci sono duomi di straordinaria bellezza."
+  },
+  "duomo": {
+    "parola": "duomo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Chiesa principale di una città, spesso la cattedrale.",
+    "esempio": "Il duomo di Milano è famoso per le sue guglie.",
+    "etimologia": "Dal latino *domus* 'casa', intesa come casa di Dio."
+  },
+  "ebani": {
+    "parola": "ebani",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *ebano*.",
+    "esempio": "Il liutaio sceglie con cura gli ebani per le sue chitarre."
+  },
+  "ebano": {
+    "parola": "ebano",
+    "categoria": "sostantivo maschile",
+    "definizione": "Albero tropicale dal legno durissimo e molto scuro; anche il legno stesso.",
+    "esempio": "I tasti neri del vecchio pianoforte erano di ebano.",
+    "etimologia": "Dal latino *ebenus*, dal greco *ébenos*."
+  },
+  "edera": {
+    "parola": "edera",
+    "categoria": "sostantivo femminile",
+    "definizione": "Pianta rampicante sempreverde che si attacca a muri e alberi.",
+    "esempio": "L'edera ricopre tutta la facciata della casa.",
+    "etimologia": "Dal latino *hedera*."
+  },
+  "edere": {
+    "parola": "edere",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *edera*.",
+    "esempio": "Le edere si arrampicano sui muri del vecchio castello."
+  },
+  "edile": {
+    "parola": "edile",
+    "categoria": "aggettivo",
+    "definizione": "Che riguarda la costruzione di case ed edifici.",
+    "esempio": "Mio zio lavora in un'impresa edile.",
+    "etimologia": "Dal latino *aedilis*, da *aedes* 'edificio'."
+  },
+  "edili": {
+    "parola": "edili",
+    "categoria": "aggettivo e sostantivo plurale",
+    "definizione": "Plurale di *edile*; come sostantivo, gli operai che lavorano nelle costruzioni.",
+    "esempio": "Gli operai edili hanno finito il tetto in una settimana."
+  },
+  "edita": {
+    "parola": "edita",
+    "categoria": "participio passato",
+    "definizione": "Femminile di *edito*: pubblicata.",
+    "esempio": "La raccolta di fiabe è stata edita da una piccola casa editrice."
+  },
+  "edite": {
+    "parola": "edite",
+    "categoria": "participio passato",
+    "definizione": "Femminile plurale di *edito*: pubblicate.",
+    "esempio": "Le lettere del poeta sono state edite dopo la sua morte."
+  },
+  "edito": {
+    "parola": "editò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *editare*: preparò un testo per la pubblicazione; anche modificò un file o un video.",
+    "esempio": "Lo studente editò il video della gita scolastica."
+  },
+  "elica": {
+    "parola": "elica",
+    "categoria": "sostantivo femminile",
+    "definizione": "Dispositivo con pale che, ruotando, spinge una nave o un aereo; in geometria, curva a spirale.",
+    "esempio": "L'elica della barca ha cominciato a girare.",
+    "etimologia": "Dal greco *hélix* 'spirale'."
+  },
+  "elogi": {
+    "parola": "elogi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *elogio*: lodi, parole di apprezzamento.",
+    "esempio": "Il cuoco ha ricevuto molti elogi per la sua torta."
+  },
+  "empio": {
+    "parola": "empio",
+    "categoria": "aggettivo",
+    "definizione": "Termine letterario: che offende la religione o la morale; malvagio, crudele.",
+    "esempio": "Nella leggenda, il re empio fu punito per la sua superbia.",
+    "etimologia": "Dal latino *impius*."
+  },
+  "epica": {
+    "parola": "epica",
+    "categoria": "sostantivo femminile",
+    "definizione": "Genere letterario che racconta le imprese di eroi e popoli; anche femminile di *epico*.",
+    "esempio": "A scuola studiamo l'epica di Omero.",
+    "etimologia": "Dal greco *epikós*, da *épos* 'parola, racconto'."
+  },
+  "epici": {
+    "parola": "epici",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale maschile di *epico*.",
+    "esempio": "I poemi epici raccontano grandi avventure di eroi."
+  },
+  "epico": {
+    "parola": "epico",
+    "categoria": "aggettivo",
+    "definizione": "Che riguarda l'epica; in senso figurato, grandioso, memorabile.",
+    "esempio": "È stato un viaggio epico attraverso le montagne."
+  },
+  "epoca": {
+    "parola": "epoca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Periodo di tempo caratterizzato da particolari eventi o caratteristiche.",
+    "esempio": "In quell'epoca non esistevano ancora i telefoni.",
+    "etimologia": "Dal greco *epochḗ* 'sosta, fermata'."
+  },
+  "erede": {
+    "parola": "erede",
+    "categoria": "sostantivo maschile e femminile",
+    "definizione": "Persona che riceve i beni di qualcuno dopo la sua morte; anche chi continua l'opera di altri.",
+    "esempio": "Il principe è l'erede al trono.",
+    "etimologia": "Dal latino *heres, heredis*."
+  },
+  "eredi": {
+    "parola": "eredi",
+    "categoria": "sostantivo plurale",
+    "definizione": "Plurale di *erede*.",
+    "esempio": "Gli eredi del pittore hanno donato i quadri al museo."
+  },
+  "eremi": {
+    "parola": "eremi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *eremo*.",
+    "esempio": "Sulle montagne dell'Abruzzo si trovano molti eremi antichi."
+  },
+  "eremo": {
+    "parola": "eremo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Luogo isolato dove vive un eremita; piccolo convento lontano dal mondo.",
+    "esempio": "Abbiamo camminato fino a un antico eremo in montagna.",
+    "etimologia": "Dal latino *eremus*, dal greco *érēmos* 'deserto'."
+  },
+  "erica": {
+    "parola": "erica",
+    "categoria": "sostantivo femminile",
+    "definizione": "Arbusto sempreverde con piccoli fiori rosa o violacei, diffuso in brughiere e boschi.",
+    "esempio": "In autunno sulla collina fiorisce l'erica.",
+    "etimologia": "Dal latino *erice*, dal greco *ereíkē*."
+  },
+  "erosa": {
+    "parola": "erosa",
+    "categoria": "participio passato",
+    "definizione": "Femminile di *eroso*, participio passato di *erodere*: consumata lentamente.",
+    "esempio": "La roccia erosa dal vento ha forme strane."
+  },
+  "erose": {
+    "parola": "erose",
+    "categoria": "participio passato e verbo",
+    "definizione": "Femminile plurale di *eroso*: consumate lentamente; anche passato remoto di *erodere*.",
+    "esempio": "Le scogliere erose dal mare sono spettacolari."
+  },
+  "esame": {
+    "parola": "esame",
+    "categoria": "sostantivo maschile",
+    "definizione": "Prova per verificare le conoscenze di qualcuno; anche controllo attento, ad esempio medico.",
+    "esempio": "Domani ho l'esame di guida.",
+    "etimologia": "Dal latino *examen*."
+  },
+  "esami": {
+    "parola": "esami",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *esame*.",
+    "esempio": "Il medico mi ha prescritto alcuni esami del sangue."
+  },
+  "esche": {
+    "parola": "esche",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *esca*: cibo usato per attirare pesci o altri animali.",
+    "esempio": "Il pescatore ha preparato le esche prima dell'alba."
+  },
+  "esile": {
+    "parola": "esile",
+    "categoria": "aggettivo",
+    "definizione": "Sottile, magro, delicato.",
+    "esempio": "La ballerina aveva una figura esile ed elegante.",
+    "etimologia": "Dal latino *exilis*."
+  },
+  "esiti": {
+    "parola": "esiti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *esito*: risultati.",
+    "esempio": "Gli esiti degli esami saranno pubblicati domani."
+  },
+  "esito": {
+    "parola": "esitò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *esitare*: rimase incerto prima di agire.",
+    "esempio": "Il ragazzo esitò un attimo prima di tuffarsi."
+  },
+  "esodo": {
+    "parola": "esodo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Partenza di molte persone insieme da un luogo; in estate, partenza in massa per le vacanze.",
+    "esempio": "Ad agosto c'è il grande esodo verso le spiagge.",
+    "etimologia": "Dal greco *éxodos* 'uscita'."
+  },
+  "estro": {
+    "parola": "estro",
+    "categoria": "sostantivo maschile",
+    "definizione": "Ispirazione creativa, fantasia; anche capriccio improvviso.",
+    "esempio": "Il pittore dipinse il quadro in un momento di estro.",
+    "etimologia": "Dal latino *oestrus*, dal greco *oîstros* 'tafano, assillo'."
+  },
+  "esule": {
+    "parola": "esule",
+    "categoria": "sostantivo e aggettivo",
+    "definizione": "Persona costretta a vivere lontano dalla propria patria.",
+    "esempio": "Il poeta visse molti anni da esule.",
+    "etimologia": "Dal latino *exul*."
+  },
+  "esuli": {
+    "parola": "esuli",
+    "categoria": "sostantivo plurale",
+    "definizione": "Plurale di *esule*.",
+    "esempio": "Gli esuli sognavano di tornare nella loro terra."
+  },
+  "etere": {
+    "parola": "etere",
+    "categoria": "sostantivo maschile",
+    "definizione": "Sostanza che un tempo si credeva riempisse lo spazio; in chimica, liquido volatile; anche il mezzo delle trasmissioni radio e TV.",
+    "esempio": "La notizia fu trasmessa via etere in tutto il Paese.",
+    "etimologia": "Dal greco *aithḗr* 'aria pura del cielo'."
+  },
+  "etica": {
+    "parola": "etica",
+    "categoria": "sostantivo femminile",
+    "definizione": "Parte della filosofia che studia il bene e il male nel comportamento umano; insieme di principi morali.",
+    "esempio": "Ogni professione ha la sua etica.",
+    "etimologia": "Dal greco *ēthikḗ*, da *êthos* 'costume'."
+  },
+  "etici": {
+    "parola": "etici",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale maschile di *etico*: che riguardano la morale.",
+    "esempio": "Il libro affronta molti problemi etici della scienza."
+  },
+  "etico": {
+    "parola": "etico",
+    "categoria": "aggettivo",
+    "definizione": "Che riguarda la morale; anche conforme ai principi morali.",
+    "esempio": "Non è etico copiare il compito di un compagno."
+  },
+  "etimi": {
+    "parola": "etimi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *etimo*: origini delle parole.",
+    "esempio": "Il dizionario riporta gli etimi di molte parole."
+  },
+  "etimo": {
+    "parola": "etimo",
+    "categoria": "sostantivo maschile",
+    "definizione": "L'origine di una parola, la forma più antica da cui deriva.",
+    "esempio": "Il professore ci ha spiegato l'etimo della parola *scuola*.",
+    "etimologia": "Dal greco *étymon* 'significato vero'."
+  },
+  "etnia": {
+    "parola": "etnia",
+    "categoria": "sostantivo femminile",
+    "definizione": "Gruppo di persone che condividono lingua, cultura e tradizioni.",
+    "esempio": "In quella città convivono persone di ogni etnia.",
+    "etimologia": "Dal greco *éthnos* 'popolo'."
+  },
+  "etnie": {
+    "parola": "etnie",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *etnia*.",
+    "esempio": "Nel Paese vivono molte etnie diverse."
+  },
+  "evasi": {
+    "parola": "evasi",
+    "categoria": "participio passato",
+    "definizione": "Plurale maschile di *evaso*: fuggiti; riferito a pratiche o ordini, sbrigati, completati.",
+    "esempio": "Tutti gli ordini evasi oggi arriveranno domani."
+  },
+  "evaso": {
+    "parola": "evaso",
+    "categoria": "participio passato e sostantivo maschile",
+    "definizione": "Participio passato di *evadere*: fuggito, soprattutto dal carcere; riferito a una pratica, sbrigato.",
+    "esempio": "L'ordine è stato evaso in giornata.",
+    "etimologia": "Dal latino *evasus*, participio di *evadere* 'uscire fuori'."
+  },
+  "facce": {
+    "parola": "facce",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *faccia*: volti; anche lati di un oggetto.",
+    "esempio": "I bambini facevano facce buffe davanti alla fotocamera."
+  },
+  "faggi": {
+    "parola": "faggi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *faggio*: alberi dal tronco liscio e grigio.",
+    "esempio": "In autunno i faggi del bosco diventano rossi."
+  },
+  "faida": {
+    "parola": "faida",
+    "categoria": "sostantivo femminile",
+    "definizione": "Lunga lotta fatta di vendette tra famiglie o gruppi rivali.",
+    "esempio": "Nel romanzo una vecchia faida divide due famiglie del paese.",
+    "etimologia": "Dal longobardo *faida* 'inimicizia'."
+  },
+  "faide": {
+    "parola": "faide",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *faida*.",
+    "esempio": "Lo storico racconta le faide tra le famiglie nobili del Medioevo."
+  },
+  "faina": {
+    "parola": "faina",
+    "categoria": "sostantivo femminile",
+    "definizione": "Piccolo mammifero carnivoro dal corpo allungato e dal pelo bruno, che a volte entra nei pollai.",
+    "esempio": "Di notte una faina è entrata nel pollaio."
+  },
+  "falce": {
+    "parola": "falce",
+    "categoria": "sostantivo femminile",
+    "definizione": "Attrezzo con una lama curva e un manico, usato per tagliare erba e grano.",
+    "esempio": "Il contadino taglia l'erba alta con la falce.",
+    "etimologia": "Dal latino *falx, falcis*."
+  },
+  "falco": {
+    "parola": "falcò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *falcare*, verbo raro: piegò a forma di falce, curvò.",
+    "esempio": "Il fabbro falcò la lama di ferro sull'incudine."
+  },
+  "falda": {
+    "parola": "falda",
+    "categoria": "sostantivo femminile",
+    "definizione": "Strato di roccia o di terreno; *falda acquifera*, strato sotterraneo d'acqua; anche ciascun lato inclinato del tetto.",
+    "esempio": "La falda acquifera fornisce acqua a tutto il paese."
+  },
+  "falde": {
+    "parola": "falde",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *falda*. *Alle falde di un monte*: ai suoi piedi.",
+    "esempio": "Il paese sorge alle falde della montagna."
+  },
+  "falsi": {
+    "parola": "falsi",
+    "categoria": "aggettivo e sostantivo maschile plurale",
+    "definizione": "Plurale di *falso*: non veri; come sostantivo, copie fatte per ingannare.",
+    "esempio": "Al museo hanno scoperto due quadri falsi."
+  },
+  "falso": {
+    "parola": "falsò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *falsare*: alterò, rese non corretto o non veritiero.",
+    "esempio": "Un errore di misura falsò il risultato dell'esperimento."
+  },
+  "fango": {
+    "parola": "fango",
+    "categoria": "sostantivo maschile",
+    "definizione": "Terra mescolata con acqua, morbida e appiccicosa.",
+    "esempio": "Dopo la pioggia le scarpe erano piene di fango."
+  },
+  "fante": {
+    "parola": "fante",
+    "categoria": "sostantivo maschile",
+    "definizione": "Soldato di fanteria; nelle carte da gioco, la figura di valore più basso.",
+    "esempio": "Ho giocato il fante di cuori e ho vinto la mano.",
+    "etimologia": "Da *infante*, dal latino *infans*."
+  },
+  "fanti": {
+    "parola": "fanti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *fante*.",
+    "esempio": "I fanti marciavano in fila lungo la strada."
+  },
+  "farro": {
+    "parola": "farro",
+    "categoria": "sostantivo maschile",
+    "definizione": "Cereale antico simile al grano, usato in zuppe e insalate.",
+    "esempio": "La nonna prepara una zuppa di farro e legumi.",
+    "etimologia": "Dal latino *far, farris*."
+  },
+  "farsa": {
+    "parola": "farsa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Breve opera teatrale comica; in senso figurato, situazione ridicola e poco seria.",
+    "esempio": "La riunione si è trasformata in una farsa.",
+    "etimologia": "Dal francese *farce*."
+  },
+  "fasce": {
+    "parola": "fasce",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *fascia*: strisce di tessuto; anche gruppi o categorie.",
+    "esempio": "Il biglietto costa meno per alcune fasce di età."
+  },
+  "fasci": {
+    "parola": "fasci",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *fascio*: mazzi di cose legate insieme; anche raggi di luce.",
+    "esempio": "Il contadino portava due fasci di legna."
+  },
+  "fasti": {
+    "parola": "fasti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *fasto*; anche glorie e splendori del passato.",
+    "esempio": "La città ricorda ancora i fasti del Rinascimento."
+  },
+  "fasto": {
+    "parola": "fasto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Lusso grandioso, sfarzo mostrato con orgoglio.",
+    "esempio": "Il matrimonio del principe fu celebrato con grande fasto.",
+    "etimologia": "Dal latino *fastus* 'superbia'."
+  },
+  "fatti": {
+    "parola": "fatti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *fatto*: avvenimenti, cose accadute.",
+    "esempio": "Il giornalista racconta i fatti senza giudicare."
+  },
+  "fatto": {
+    "parola": "fatto",
+    "categoria": "sostantivo maschile e participio passato",
+    "definizione": "Avvenimento, cosa accaduta; anche participio passato di *fare*.",
+    "esempio": "Ho fatto i compiti prima di cena.",
+    "etimologia": "Dal latino *factum*."
+  },
+  "fatuo": {
+    "parola": "fatuo",
+    "categoria": "aggettivo",
+    "definizione": "Vanitoso e superficiale, privo di sostanza. *Fuoco fatuo*: fiammella che appare di notte su paludi o cimiteri.",
+    "esempio": "Era un ragazzo fatuo, attento solo al proprio aspetto.",
+    "etimologia": "Dal latino *fatuus* 'sciocco'."
+  },
+  "fauci": {
+    "parola": "fauci",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Parte interna della bocca di un animale feroce, fino all'inizio della gola.",
+    "esempio": "Il leone spalancò le fauci e ruggì.",
+    "etimologia": "Dal latino *fauces*."
+  }
+}

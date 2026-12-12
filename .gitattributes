@@ -1,0 +1,3 @@
+# Generated PDFs are plain-ASCII but byte-offset sensitive: never convert line endings.
+*.pdf binary
+*.png binary

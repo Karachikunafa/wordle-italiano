@@ -1,0 +1,1821 @@
+{
+  "losco": {
+    "parola": "losco",
+    "categoria": "aggettivo",
+    "definizione": "Che fa nascere sospetti, poco chiaro e poco onesto; detto di persone, affari o sguardi.",
+    "esempio": "Un tipo losco si aggirava da ore intorno al parcheggio.",
+    "etimologia": "Dal latino *luscus* 'guercio, che vede da un occhio solo'."
+  },
+  "lotta": {
+    "parola": "lotta",
+    "categoria": "sostantivo femminile",
+    "definizione": "Scontro corpo a corpo tra persone o animali; impegno contro una difficoltà; anche sport di combattimento.",
+    "esempio": "La lotta contro l'inquinamento riguarda ognuno di noi.",
+    "etimologia": "Da *lottare*, dal latino *luctari*."
+  },
+  "lotte": {
+    "parola": "lotte",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *lotta*: combattimenti, scontri o sforzi per ottenere qualcosa.",
+    "esempio": "I lavoratori ricordano le lotte per ottenere orari più giusti."
+  },
+  "lotti": {
+    "parola": "lotti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *lotto*: porzioni in cui si divide un terreno o un insieme di merci.",
+    "esempio": "Il campo è stato diviso in quattro lotti da vendere."
+  },
+  "lotto": {
+    "parola": "lottò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *lottare*: combatté, si impegnò con forza per ottenere qualcosa.",
+    "esempio": "Il nonno lottò per anni per aprire la sua piccola bottega."
+  },
+  "lucro": {
+    "parola": "lucrò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *lucrare*: ricavò un guadagno, trasse profitto.",
+    "esempio": "Il mercante lucrò parecchio vendendo spezie nei porti del Mediterraneo."
+  },
+  "lunga": {
+    "parola": "lunga",
+    "categoria": "aggettivo femminile",
+    "definizione": "Femminile di *lungo*: che ha una grande estensione o che dura molto tempo.",
+    "esempio": "Ci aspetta una lunga camminata fino al rifugio."
+  },
+  "lungo": {
+    "parola": "lungo",
+    "categoria": "aggettivo; preposizione",
+    "definizione": "Che si estende molto nello spazio o dura molto nel tempo. Come preposizione: seguendo il bordo di qualcosa.",
+    "esempio": "Abbiamo passeggiato lungo il fiume fino al tramonto.",
+    "etimologia": "Dal latino *longus*."
+  },
+  "luogo": {
+    "parola": "luogo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Parte di spazio, posto preciso in cui si trova qualcosa o accade un fatto.",
+    "esempio": "Questo parco è il luogo ideale per un picnic.",
+    "etimologia": "Dal latino *locus*."
+  },
+  "lussi": {
+    "parola": "lussi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *lusso*: cose costose e non necessarie, piaceri che si concedono raramente.",
+    "esempio": "Quest'anno non possiamo permetterci troppi lussi."
+  },
+  "lusso": {
+    "parola": "lussò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *lussare*: fece uscire un osso dalla sua articolazione.",
+    "esempio": "Cadendo dalla bici, Marco si lussò la spalla."
+  },
+  "lutti": {
+    "parola": "lutti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *lutto*: dolori per la perdita di persone care.",
+    "esempio": "Il paese ha superato insieme i lutti causati dall'alluvione."
+  },
+  "lutto": {
+    "parola": "lutto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Dolore per la morte di una persona cara e i segni esteriori che lo esprimono, come gli abiti scuri.",
+    "esempio": "Per il lutto cittadino i negozi sono rimasti chiusi.",
+    "etimologia": "Dal latino *luctus* 'pianto, dolore'."
+  },
+  "madia": {
+    "parola": "madia",
+    "categoria": "sostantivo femminile",
+    "definizione": "Mobile di legno della cucina tradizionale, usato un tempo per impastare e conservare il pane.",
+    "esempio": "Nella casa dei nonni c'è ancora una vecchia madia di noce."
+  },
+  "madre": {
+    "parola": "madre",
+    "categoria": "sostantivo femminile",
+    "definizione": "Donna che ha avuto figli, rispetto ai figli stessi; in senso figurato, origine di qualcosa.",
+    "esempio": "Mia madre prepara sempre la torta di mele la domenica.",
+    "etimologia": "Dal latino *mater*."
+  },
+  "madri": {
+    "parola": "madri",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *madre*: donne rispetto ai propri figli.",
+    "esempio": "Le madri aspettavano i bambini all'uscita della scuola."
+  },
+  "maghi": {
+    "parola": "maghi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *mago*: persone che praticano la magia o fanno giochi di prestigio; anche esperti molto abili.",
+    "esempio": "Alla festa sono arrivati due maghi con conigli e cappelli."
+  },
+  "magia": {
+    "parola": "magia",
+    "categoria": "sostantivo femminile",
+    "definizione": "Arte di ottenere effetti straordinari con mezzi misteriosi; in senso figurato, fascino speciale.",
+    "esempio": "La neve aveva dato al paesaggio una vera magia.",
+    "etimologia": "Dal greco *mageía*, attraverso il latino *magia*."
+  },
+  "magie": {
+    "parola": "magie",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *magia*: incantesimi o giochi di prestigio che sembrano impossibili.",
+    "esempio": "Il prestigiatore ha incantato i bambini con le sue magie."
+  },
+  "magma": {
+    "parola": "magma",
+    "categoria": "sostantivo maschile",
+    "definizione": "Massa di rocce fuse e molto calde che si trova sotto la crosta terrestre ed esce dai vulcani.",
+    "esempio": "Il magma risale lentamente nel cratere del vulcano.",
+    "etimologia": "Dal greco *mágma* 'massa impastata'."
+  },
+  "magra": {
+    "parola": "magra",
+    "categoria": "aggettivo femminile; sostantivo femminile",
+    "definizione": "Femminile di *magro*. Come sostantivo: livello molto basso dell'acqua di un fiume.",
+    "esempio": "D'estate il torrente è in magra e si vedono i sassi."
+  },
+  "magri": {
+    "parola": "magri",
+    "categoria": "aggettivo maschile plurale",
+    "definizione": "Plurale di *magro*: con poco grasso, sottili; anche scarsi.",
+    "esempio": "I gatti randagi erano magri e affamati."
+  },
+  "magro": {
+    "parola": "magro",
+    "categoria": "aggettivo",
+    "definizione": "Che ha poco grasso sul corpo; detto di cibi, con pochi grassi; in senso figurato, scarso.",
+    "esempio": "Il medico consiglia di mangiare formaggio magro.",
+    "etimologia": "Dal latino *macer*."
+  },
+  "malga": {
+    "parola": "malga",
+    "categoria": "sostantivo femminile",
+    "definizione": "Costruzione di alta montagna dove d'estate si portano le mucche al pascolo e si produce il formaggio.",
+    "esempio": "Abbiamo comprato burro fresco in una malga sopra il paese."
+  },
+  "malia": {
+    "parola": "malia",
+    "categoria": "sostantivo femminile",
+    "definizione": "Incantesimo; più spesso, fascino forte e misterioso che attrae.",
+    "esempio": "Il borgo al tramonto esercita una malia irresistibile."
+  },
+  "malta": {
+    "parola": "malta",
+    "categoria": "sostantivo femminile",
+    "definizione": "Impasto di sabbia, acqua e calce o cemento usato per unire mattoni e pietre.",
+    "esempio": "Il muratore stende la malta tra un mattone e l'altro.",
+    "etimologia": "Dal latino *maltha*, di origine greca."
+  },
+  "malte": {
+    "parola": "malte",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *malta*: impasti usati in edilizia per unire o rivestire.",
+    "esempio": "Per restaurare il castello si usano malte simili a quelle antiche."
+  },
+  "malto": {
+    "parola": "malto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Orzo o altro cereale fatto germogliare e poi seccato, usato per produrre birra e dolci.",
+    "esempio": "Al supermercato ho trovato dei biscotti al malto.",
+    "etimologia": "Dall'inglese *malt*."
+  },
+  "malva": {
+    "parola": "malva",
+    "categoria": "sostantivo femminile",
+    "definizione": "Pianta erbacea con fiori rosa o violetti, usata per tisane calmanti; anche il colore lilla.",
+    "esempio": "La nonna mi prepara una tisana di malva quando ho la tosse.",
+    "etimologia": "Dal latino *malva*."
+  },
+  "malve": {
+    "parola": "malve",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *malva*: piante dai fiori rosa o violetti.",
+    "esempio": "Lungo il sentiero fioriscono le malve selvatiche."
+  },
+  "mambo": {
+    "parola": "mambo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Ballo vivace di origine cubana, diffuso a metà del Novecento, e la musica che lo accompagna.",
+    "esempio": "Alla festa del paese l'orchestra ha suonato un mambo.",
+    "etimologia": "Voce dello spagnolo di Cuba."
+  },
+  "mamma": {
+    "parola": "mamma",
+    "categoria": "sostantivo femminile",
+    "definizione": "Modo affettuoso e familiare per indicare la madre.",
+    "esempio": "La mamma mi accompagna a scuola ogni mattina.",
+    "etimologia": "Voce infantile, già presente nel latino *mamma*."
+  },
+  "mamme": {
+    "parola": "mamme",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *mamma*: madri, chiamate in modo affettuoso.",
+    "esempio": "Le mamme hanno organizzato una merenda al parco."
+  },
+  "mance": {
+    "parola": "mance",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *mancia*: piccole somme date in più per ringraziare di un servizio.",
+    "esempio": "Il cameriere ha ricevuto buone mance durante l'estate."
+  },
+  "mango": {
+    "parola": "mango",
+    "categoria": "sostantivo maschile",
+    "definizione": "Albero tropicale e il suo frutto dolce e succoso, con polpa arancione e un grosso nocciolo.",
+    "esempio": "A colazione ho mangiato uno yogurt con pezzi di mango.",
+    "etimologia": "Dal portoghese *manga*, di origine tamil."
+  },
+  "mania": {
+    "parola": "mania",
+    "categoria": "sostantivo femminile",
+    "definizione": "Abitudine fissa o passione esagerata per qualcosa; in medicina, stato di forte eccitazione.",
+    "esempio": "Mio fratello ha la mania di riordinare i libri per colore.",
+    "etimologia": "Dal greco *manía* 'follia'."
+  },
+  "manie": {
+    "parola": "manie",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *mania*: fissazioni, abitudini strane o passioni esagerate.",
+    "esempio": "Ognuno ha le sue piccole manie, come zio Carlo con il caffè."
+  },
+  "manna": {
+    "parola": "manna",
+    "categoria": "sostantivo femminile",
+    "definizione": "Nella Bibbia, cibo caduto dal cielo per il popolo nel deserto; in senso figurato, aiuto inatteso e prezioso.",
+    "esempio": "Quella pioggia è stata una manna per i campi assetati.",
+    "etimologia": "Dall'ebraico *mān*, attraverso il greco e il latino."
+  },
+  "manto": {
+    "parola": "manto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Mantello lungo e ampio; in senso esteso, strato che copre qualcosa o pelo di un animale.",
+    "esempio": "Al mattino un manto di neve copriva tutto il giardino.",
+    "etimologia": "Dal latino tardo *mantum*."
+  },
+  "manzo": {
+    "parola": "manzo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Bovino giovane allevato per la carne; anche la carne stessa.",
+    "esempio": "Per cena papà ha preparato uno spezzatino di manzo."
+  },
+  "mappa": {
+    "parola": "mappa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Disegno che rappresenta in piccolo un territorio, una città o un luogo.",
+    "esempio": "Con la mappa del museo abbiamo trovato subito la sala egizia.",
+    "etimologia": "Dal latino *mappa* 'tovagliolo, drappo'."
+  },
+  "mappe": {
+    "parola": "mappe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *mappa*: rappresentazioni grafiche di territori o luoghi.",
+    "esempio": "Prima del viaggio abbiamo stampato le mappe dei sentieri."
+  },
+  "marca": {
+    "parola": "marca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Nome o segno che distingue i prodotti di un'azienda; nella storia, territorio di confine.",
+    "esempio": "Che marca di scarpe da corsa mi consigli?",
+    "etimologia": "Dal germanico *marka* 'segno, confine'."
+  },
+  "marce": {
+    "parola": "marce",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *marcia*: camminate a passo regolare; anche le velocità del cambio di un veicolo.",
+    "esempio": "La mia bicicletta ha ventuno marce."
+  },
+  "marea": {
+    "parola": "marea",
+    "categoria": "sostantivo femminile",
+    "definizione": "Salita e discesa periodica del livello del mare dovute alla Luna; in senso figurato, grande quantità.",
+    "esempio": "Con la bassa marea si possono raccogliere conchiglie sulla sabbia."
+  },
+  "maree": {
+    "parola": "maree",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *marea*: innalzamenti e abbassamenti periodici del mare.",
+    "esempio": "A Venezia le maree più alte allagano piazza San Marco."
+  },
+  "marmi": {
+    "parola": "marmi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *marmo*: tipi o blocchi di questa pietra; anche statue o opere in marmo.",
+    "esempio": "In chiesa abbiamo ammirato marmi bianchi e rosa."
+  },
+  "marmo": {
+    "parola": "marmo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Pietra dura e pregiata, spesso bianca o venata, che si può lucidare; usata per statue ed edifici.",
+    "esempio": "Il marmo di Carrara è famoso in tutto il mondo.",
+    "etimologia": "Dal latino *marmor*, di origine greca."
+  },
+  "marzo": {
+    "parola": "marzo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Terzo mese dell'anno, di trentuno giorni, in cui comincia la primavera.",
+    "esempio": "A marzo nel nostro giardino fioriscono i primi tulipani.",
+    "etimologia": "Dal latino *Martius*, mese dedicato al dio Marte."
+  },
+  "massa": {
+    "parola": "massa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Grande quantità di materia o di persone; in fisica, quantità di materia di un corpo.",
+    "esempio": "Una massa di tifosi aspettava la squadra all'aeroporto.",
+    "etimologia": "Dal latino *massa*, di origine greca."
+  },
+  "masse": {
+    "parola": "masse",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *massa*: grandi quantità; anche il popolo, la gente comune.",
+    "esempio": "Quel cantante sa entusiasmare le masse."
+  },
+  "massi": {
+    "parola": "massi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *masso*: grossi blocchi di pietra.",
+    "esempio": "Dopo la frana alcuni massi bloccavano la strada."
+  },
+  "masso": {
+    "parola": "masso",
+    "categoria": "sostantivo maschile",
+    "definizione": "Grande e pesante blocco di pietra, staccato dalla roccia.",
+    "esempio": "I ragazzi si sono seduti su un masso per riposare."
+  },
+  "mazza": {
+    "parola": "mazza",
+    "categoria": "sostantivo femminile",
+    "definizione": "Bastone grosso e pesante; attrezzo per colpire, come quello del baseball o del golf.",
+    "esempio": "Il battitore ha colpito la palla con la mazza."
+  },
+  "mazzi": {
+    "parola": "mazzi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *mazzo*: insiemi di fiori o oggetti legati; serie di carte da gioco.",
+    "esempio": "Al mercato vendevano mazzi di girasoli."
+  },
+  "mazzo": {
+    "parola": "mazzo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Insieme di fiori, chiavi o altri oggetti tenuti insieme; serie completa di carte da gioco.",
+    "esempio": "Per il compleanno della mamma ho comprato un mazzo di rose."
+  },
+  "media": {
+    "parola": "media",
+    "categoria": "sostantivo femminile",
+    "definizione": "Valore che si ottiene sommando più numeri e dividendo per quanti sono; anche la scuola media.",
+    "esempio": "Quest'anno Giulia ha la media dell'otto in matematica."
+  },
+  "medie": {
+    "parola": "medie",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *media*: valori medi; *le medie* sono la scuola secondaria di primo grado.",
+    "esempio": "Mia sorella frequenta ancora le medie, io invece sono al liceo."
+  },
+  "medio": {
+    "parola": "mediò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *mediare*: fece da intermediario per arrivare a un accordo.",
+    "esempio": "Il sindaco mediò tra i commercianti e i residenti."
+  },
+  "melma": {
+    "parola": "melma",
+    "categoria": "sostantivo femminile",
+    "definizione": "Fango molle e appiccicoso che si forma sul fondo di stagni, fossi e paludi.",
+    "esempio": "Gli stivali sono rimasti incastrati nella melma dello stagno."
+  },
+  "mensa": {
+    "parola": "mensa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Locale dove mangiano insieme studenti, lavoratori o soldati; anche il servizio dei pasti.",
+    "esempio": "Oggi alla mensa della scuola c'erano lasagne.",
+    "etimologia": "Dal latino *mensa* 'tavola'."
+  },
+  "mense": {
+    "parola": "mense",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *mensa*: locali o servizi per i pasti collettivi.",
+    "esempio": "Le mense universitarie offrono anche piatti vegetariani."
+  },
+  "menta": {
+    "parola": "menta",
+    "categoria": "sostantivo femminile",
+    "definizione": "Pianta aromatica dal profumo fresco, usata in cucina, nelle bevande e nei dolci.",
+    "esempio": "D'estate preparo il tè freddo con foglie di menta.",
+    "etimologia": "Dal latino *menta*."
+  },
+  "mente": {
+    "parola": "mente",
+    "categoria": "sostantivo femminile",
+    "definizione": "Capacità di pensare, capire e ricordare; anche persona molto intelligente.",
+    "esempio": "Prima dell'esame cerco di tenere la mente tranquilla.",
+    "etimologia": "Dal latino *mens, mentis*."
+  },
+  "mento": {
+    "parola": "mento",
+    "categoria": "sostantivo maschile",
+    "definizione": "Parte del viso sotto la bocca, sporgente, formata dalla mandibola.",
+    "esempio": "Il bambino si è sporcato il mento di gelato.",
+    "etimologia": "Dal latino *mentum*."
+  },
+  "merce": {
+    "parola": "mercé",
+    "categoria": "sostantivo femminile",
+    "definizione": "Termine letterario per grazia, pietà. Si usa soprattutto in *alla mercé di*, cioè in balia di qualcuno o qualcosa.",
+    "esempio": "La piccola barca era alla mercé delle onde.",
+    "etimologia": "Dal latino *merces* 'ricompensa'."
+  },
+  "merci": {
+    "parola": "merci",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *merce*: prodotti che si comprano, si vendono o si trasportano.",
+    "esempio": "Il camion consegna le merci al supermercato ogni mattina."
+  },
+  "merlo": {
+    "parola": "merlò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *merlare*: dotò mura o torri di merli, cioè di sporgenze in cima.",
+    "esempio": "L'architetto merlò le mura del nuovo castello."
+  },
+  "messo": {
+    "parola": "messo",
+    "categoria": "participio passato; sostantivo maschile",
+    "definizione": "Participio passato di *mettere*. Come sostantivo: persona incaricata di portare messaggi o avvisi ufficiali.",
+    "esempio": "Dove hai messo le chiavi della macchina?"
+  },
+  "meste": {
+    "parola": "meste",
+    "categoria": "aggettivo femminile plurale",
+    "definizione": "Femminile plurale di *mesto*: tristi, malinconiche.",
+    "esempio": "Dopo la partita persa, le ragazze tornarono a casa meste."
+  },
+  "mesto": {
+    "parola": "mestò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *mestare*: rimescolò un liquido o un impasto con un mestolo.",
+    "esempio": "La cuoca mestò la polenta per quasi un'ora."
+  },
+  "meteo": {
+    "parola": "meteo",
+    "categoria": "sostantivo maschile invariabile",
+    "definizione": "Le previsioni del tempo, o il bollettino che le comunica.",
+    "esempio": "Secondo il meteo domani pioverà tutto il giorno.",
+    "etimologia": "Accorciamento di *meteorologico*."
+  },
+  "metri": {
+    "parola": "metri",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *metro*: unità di misura della lunghezza; anche strumenti per misurare.",
+    "esempio": "La piscina è lunga venticinque metri."
+  },
+  "metro": {
+    "parola": "metrò",
+    "categoria": "sostantivo maschile invariabile",
+    "definizione": "Metropolitana, ferrovia urbana che corre soprattutto sotto terra.",
+    "esempio": "Per andare in centro prendiamo il metrò.",
+    "etimologia": "Dal francese *métro*, accorciamento di *métropolitain*."
+  },
+  "mezza": {
+    "parola": "mezza",
+    "categoria": "aggettivo femminile",
+    "definizione": "Femminile di *mezzo*: che è la metà di qualcosa. Come sostantivo, *la mezza* indica le dodici e trenta.",
+    "esempio": "Ho bevuto mezza bottiglia d'acqua durante la corsa."
+  },
+  "mezze": {
+    "parola": "mezze",
+    "categoria": "aggettivo femminile plurale",
+    "definizione": "Femminile plurale di *mezzo*: che sono la metà; anche incomplete, non del tutto.",
+    "esempio": "Non mi piacciono le mezze misure: decidiamo con chiarezza."
+  },
+  "mezzi": {
+    "parola": "mezzi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *mezzo*: strumenti, veicoli o risorse economiche per fare qualcosa.",
+    "esempio": "Con i mezzi pubblici arrivo in ufficio in venti minuti."
+  },
+  "mezzo": {
+    "parola": "mezzo",
+    "categoria": "aggettivo; sostantivo maschile",
+    "definizione": "Che è la metà di un intero. Come sostantivo: centro di qualcosa, oppure strumento o veicolo.",
+    "esempio": "Il gatto dormiva in mezzo al letto.",
+    "etimologia": "Dal latino *medius*."
+  },
+  "micce": {
+    "parola": "micce",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *miccia*: cordicelle che bruciano lentamente per accendere fuochi d'artificio o cariche.",
+    "esempio": "Gli artificieri controllavano le micce prima dello spettacolo."
+  },
+  "miche": {
+    "parola": "miche",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *mica*: minerali lucenti che si sfaldano in lamine sottili.",
+    "esempio": "Nel granito brillano piccole miche argentate."
+  },
+  "micio": {
+    "parola": "micio",
+    "categoria": "sostantivo maschile",
+    "definizione": "Modo affettuoso e familiare per chiamare il gatto.",
+    "esempio": "Il micio dorme tutto il pomeriggio sul divano."
+  },
+  "miele": {
+    "parola": "miele",
+    "categoria": "sostantivo maschile",
+    "definizione": "Sostanza dolce e densa prodotta dalle api con il nettare dei fiori.",
+    "esempio": "Nel latte caldo metto sempre un cucchiaino di miele.",
+    "etimologia": "Dal latino *mel, mellis*."
+  },
+  "mieli": {
+    "parola": "mieli",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *miele*: tipi diversi di miele.",
+    "esempio": "Alla fiera abbiamo assaggiato mieli di castagno e di acacia."
+  },
+  "mille": {
+    "parola": "mille",
+    "categoria": "aggettivo numerale cardinale",
+    "definizione": "Numero che corrisponde a dieci volte cento; in senso figurato, moltissimi.",
+    "esempio": "Ti ringrazio mille volte per l'aiuto!",
+    "etimologia": "Dal latino *mille*."
+  },
+  "milza": {
+    "parola": "milza",
+    "categoria": "sostantivo femminile",
+    "definizione": "Organo dell'addome, a sinistra dello stomaco, che filtra il sangue e aiuta le difese del corpo.",
+    "esempio": "Dopo la corsa sentivo una fitta vicino alla milza."
+  },
+  "milze": {
+    "parola": "milze",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *milza*: organi dell'addome che filtrano il sangue.",
+    "esempio": "Il veterinario ha spiegato come sono fatte le milze dei cavalli."
+  },
+  "miope": {
+    "parola": "miope",
+    "categoria": "aggettivo",
+    "definizione": "Che vede male gli oggetti lontani; in senso figurato, che non sa guardare al futuro.",
+    "esempio": "Sono miope, quindi alla lavagna porto sempre gli occhiali.",
+    "etimologia": "Dal greco *mýōps*, da *mýein* 'socchiudere' e *ṓps* 'occhio'."
+  },
+  "miopi": {
+    "parola": "miopi",
+    "categoria": "aggettivo plurale",
+    "definizione": "Plurale di *miope*: che vedono male da lontano; anche poco lungimiranti.",
+    "esempio": "In classe tre ragazzi sono miopi e portano gli occhiali."
+  },
+  "mirra": {
+    "parola": "mirra",
+    "categoria": "sostantivo femminile",
+    "definizione": "Resina profumata ricavata da alcuni alberi dell'Africa e dell'Arabia, usata per incensi e profumi.",
+    "esempio": "Secondo il racconto, i Magi portarono oro, incenso e mirra.",
+    "etimologia": "Dal greco *mýrrha*, di origine semitica."
+  },
+  "mirti": {
+    "parola": "mirti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *mirto*: arbusti sempreverdi della macchia mediterranea.",
+    "esempio": "Sulla collina crescono mirti e rosmarini selvatici."
+  },
+  "mirto": {
+    "parola": "mirto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Arbusto sempreverde mediterraneo con fiori bianchi e bacche scure, usate anche per un liquore.",
+    "esempio": "In Sardegna abbiamo visto cespugli di mirto ovunque.",
+    "etimologia": "Dal latino *myrtus*, di origine greca."
+  },
+  "mista": {
+    "parola": "mista",
+    "categoria": "aggettivo femminile",
+    "definizione": "Femminile di *misto*: composta da elementi diversi.",
+    "esempio": "Per contorno ho ordinato un'insalata mista."
+  },
+  "misti": {
+    "parola": "misti",
+    "categoria": "aggettivo maschile plurale",
+    "definizione": "Plurale di *misto*: formati da elementi diversi messi insieme.",
+    "esempio": "In pasticceria abbiamo preso dei biscotti misti."
+  },
+  "misto": {
+    "parola": "misto",
+    "categoria": "aggettivo; sostantivo maschile",
+    "definizione": "Formato da elementi di tipo diverso; come sostantivo, mescolanza.",
+    "esempio": "Al ristorante abbiamo diviso un fritto misto di pesce.",
+    "etimologia": "Dal latino *mixtus*, participio di *miscere* 'mescolare'."
+  },
+  "mogli": {
+    "parola": "mogli",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *moglie*: donne sposate, rispetto ai loro mariti.",
+    "esempio": "I pescatori tornavano a riva dove li aspettavano le mogli e i figli."
+  },
+  "molla": {
+    "parola": "molla",
+    "categoria": "sostantivo femminile",
+    "definizione": "Oggetto elastico, spesso a spirale di metallo, che torna alla sua forma dopo essere stato premuto o tirato.",
+    "esempio": "Il materasso è rotto: si sente una molla sotto la schiena."
+  },
+  "molle": {
+    "parola": "molle",
+    "categoria": "aggettivo",
+    "definizione": "Morbido, che cede facilmente; bagnato; in senso figurato, debole. Anche plurale di *molla*.",
+    "esempio": "Dopo la pioggia il terreno era molle e fangoso.",
+    "etimologia": "Dal latino *mollis*."
+  },
+  "molta": {
+    "parola": "molta",
+    "categoria": "aggettivo femminile",
+    "definizione": "Femminile di *molto*: in grande quantità.",
+    "esempio": "Per fare questo puzzle serve molta pazienza."
+  },
+  "molto": {
+    "parola": "molto",
+    "categoria": "avverbio; aggettivo",
+    "definizione": "Come avverbio: tanto, in grande misura. Come aggettivo: numeroso, abbondante.",
+    "esempio": "Il film mi è piaciuto molto.",
+    "etimologia": "Dal latino *multus*."
+  },
+  "mondo": {
+    "parola": "mondò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *mondare*: pulì togliendo buccia, scorza o parti da scartare.",
+    "esempio": "La nonna mondò le patate prima di bollirle."
+  },
+  "monte": {
+    "parola": "monte",
+    "categoria": "sostantivo maschile",
+    "definizione": "Grande rilievo del terreno, più alto di una collina; in senso figurato, grande quantità.",
+    "esempio": "Domenica saliamo sul monte più alto della valle.",
+    "etimologia": "Dal latino *mons, montis*."
+  },
+  "monti": {
+    "parola": "monti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *monte*: montagne, rilievi alti del terreno.",
+    "esempio": "In agosto andiamo in vacanza ai monti."
+  },
+  "morbo": {
+    "parola": "morbo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Malattia, soprattutto se grave o contagiosa; termine piuttosto formale.",
+    "esempio": "Nel Medioevo un morbo terribile colpì molte città europee.",
+    "etimologia": "Dal latino *morbus*."
+  },
+  "moria": {
+    "parola": "moria",
+    "categoria": "sostantivo femminile",
+    "definizione": "Morte di molti animali o piante in poco tempo, causata da malattie o da altri fattori.",
+    "esempio": "Quest'anno c'è stata una moria di api nella zona."
+  },
+  "morsa": {
+    "parola": "morsa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Attrezzo con due ganasce che stringono un oggetto da lavorare; in senso figurato, stretta forte.",
+    "esempio": "Il falegname blocca l'asse di legno nella morsa."
+  },
+  "morsi": {
+    "parola": "morsi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *morso*: colpi dati con i denti o bocconi. Anche passato remoto di *mordere* (io morsi).",
+    "esempio": "Ho mangiato il panino in quattro morsi."
+  },
+  "morso": {
+    "parola": "morso",
+    "categoria": "sostantivo maschile",
+    "definizione": "Atto del mordere e segno che lascia; boccone; anche ferro in bocca al cavallo collegato alle redini.",
+    "esempio": "Il cane ha dato un morso al suo osso di gomma.",
+    "etimologia": "Dal latino *morsus*, da *mordere*."
+  },
+  "mosca": {
+    "parola": "mosca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Piccolo insetto volante con due ali, molto comune nelle case d'estate.",
+    "esempio": "Una mosca continuava a ronzare intorno alla frutta.",
+    "etimologia": "Dal latino *musca*."
+  },
+  "mossa": {
+    "parola": "mossa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Movimento del corpo; azione in un gioco o scelta fatta per ottenere un risultato.",
+    "esempio": "Con una mossa astuta ho vinto la partita a scacchi."
+  },
+  "mosso": {
+    "parola": "mosso",
+    "categoria": "participio passato; aggettivo",
+    "definizione": "Participio passato di *muovere*. Come aggettivo: agitato, detto del mare; sfocato, detto di una foto.",
+    "esempio": "Oggi il mare è mosso e non si può fare il bagno."
+  },
+  "mosti": {
+    "parola": "mosti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *mosto*: succhi d'uva non ancora fermentati.",
+    "esempio": "In cantina i mosti riposano nelle botti."
+  },
+  "mosto": {
+    "parola": "mosto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Succo ottenuto spremendo l'uva, prima che fermenti e diventi vino.",
+    "esempio": "Durante la vendemmia abbiamo assaggiato il mosto dolce.",
+    "etimologia": "Dal latino *mustum*."
+  },
+  "motto": {
+    "parola": "motto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Frase breve che esprime un principio o una regola di vita; anche battuta spiritosa.",
+    "esempio": "Il motto della nostra squadra è: mai arrendersi!",
+    "etimologia": "Dal latino tardo *muttum* 'parola, suono'."
+  },
+  "mucca": {
+    "parola": "mucca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Femmina adulta dei bovini, allevata soprattutto per il latte.",
+    "esempio": "In fattoria i bambini hanno visto mungere una mucca."
+  },
+  "muffa": {
+    "parola": "muffa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Insieme di piccoli funghi che crescono sui cibi o sui muri umidi, formando macchie verdi o grigie.",
+    "esempio": "Sul pane vecchio è comparsa la muffa."
+  },
+  "muffe": {
+    "parola": "muffe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *muffa*: funghi microscopici che crescono su cibi o superfici umide.",
+    "esempio": "Alcune muffe servono a produrre formaggi famosi."
+  },
+  "multa": {
+    "parola": "multa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Somma di denaro da pagare come punizione per aver violato una regola.",
+    "esempio": "Papà ha preso una multa per divieto di sosta.",
+    "etimologia": "Dal latino *multa* 'pena in denaro'."
+  },
+  "multe": {
+    "parola": "multe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *multa*: sanzioni in denaro.",
+    "esempio": "Il vigile ha fatto molte multe davanti alla stazione."
+  },
+  "musei": {
+    "parola": "musei",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *museo*: luoghi dove si conservano ed espongono opere e oggetti.",
+    "esempio": "A Firenze abbiamo visitato tre musei in due giorni."
+  },
+  "museo": {
+    "parola": "museo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Edificio dove si conservano e si mostrano al pubblico opere d'arte, reperti o oggetti di interesse.",
+    "esempio": "Al museo di scienze c'è lo scheletro di un dinosauro.",
+    "etimologia": "Dal latino *museum*, dal greco *mouseîon* 'luogo delle Muse'."
+  },
+  "mutui": {
+    "parola": "mutui",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *mutuo*: prestiti di denaro, spesso per comprare casa, da restituire a rate.",
+    "esempio": "Le banche offrono mutui per le giovani coppie."
+  },
+  "mutuo": {
+    "parola": "mutuò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *mutuare*: prese in prestito, adottò da altri idee o parole.",
+    "esempio": "L'italiano mutuò molte parole dal francese."
+  },
+  "nanna": {
+    "parola": "nanna",
+    "categoria": "sostantivo femminile",
+    "definizione": "Nel linguaggio dei bambini, il sonno, il dormire. Si usa in *fare la nanna*, *andare a nanna*.",
+    "esempio": "È tardi, piccolo: è ora di fare la nanna!"
+  },
+  "nanne": {
+    "parola": "nanne",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *nanna*: nel linguaggio infantile, dormite, sonnellini.",
+    "esempio": "Il cucciolo fa lunghe nanne dopo il gioco."
+  },
+  "nappa": {
+    "parola": "nappa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Fiocco ornamentale di fili legati a un'estremità; anche pelle morbida usata per borse e guanti.",
+    "esempio": "La tenda è legata con un cordone che finisce con una nappa."
+  },
+  "nardo": {
+    "parola": "nardo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Pianta aromatica da cui si ricava un olio profumato, molto prezioso nell'antichità.",
+    "esempio": "Nei testi antichi si parla spesso di unguento di nardo.",
+    "etimologia": "Dal latino *nardus*, di origine greca."
+  },
+  "nembo": {
+    "parola": "nembo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Nuvola scura e bassa carica di pioggia o grandine; termine letterario.",
+    "esempio": "Un nembo minaccioso avanzava sopra la valle.",
+    "etimologia": "Dal latino *nimbus*."
+  },
+  "nenia": {
+    "parola": "nenia",
+    "categoria": "sostantivo femminile",
+    "definizione": "Canto lento e monotono, come una ninnananna; in senso figurato, discorso ripetitivo e noioso.",
+    "esempio": "La nonna cantava una dolce nenia per far addormentare il nipote.",
+    "etimologia": "Dal latino *nenia* 'canto funebre'."
+  },
+  "nenie": {
+    "parola": "nenie",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *nenia*: canti lenti e monotoni; discorsi ripetitivi.",
+    "esempio": "Le vecchie nenie popolari si tramandano di generazione in generazione."
+  },
+  "nerbo": {
+    "parola": "nerbo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Forza, vigore; la parte più forte e importante di qualcosa.",
+    "esempio": "Questi giocatori sono il nerbo della squadra.",
+    "etimologia": "Dal latino *nervus*."
+  },
+  "nervi": {
+    "parola": "nervi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *nervo*; in senso figurato, la calma o l'irritabilità di una persona.",
+    "esempio": "Durante l'esame bisogna avere i nervi saldi."
+  },
+  "nervo": {
+    "parola": "nervo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Fascio di fibre che trasporta segnali tra il cervello e le varie parti del corpo.",
+    "esempio": "Il dentista ha detto che il dente ha il nervo infiammato.",
+    "etimologia": "Dal latino *nervus*."
+  },
+  "nesso": {
+    "parola": "nesso",
+    "categoria": "sostantivo maschile",
+    "definizione": "Legame, collegamento logico tra due fatti o idee.",
+    "esempio": "Non vedo alcun nesso tra le due notizie.",
+    "etimologia": "Dal latino *nexus*, da *nectere* 'legare'."
+  },
+  "netta": {
+    "parola": "netta",
+    "categoria": "aggettivo femminile",
+    "definizione": "Femminile di *netto*: chiara, precisa, senza incertezze; anche pulita.",
+    "esempio": "La nostra squadra ha ottenuto una vittoria netta."
+  },
+  "nette": {
+    "parola": "nette",
+    "categoria": "aggettivo femminile plurale",
+    "definizione": "Femminile plurale di *netto*: chiare, ben definite.",
+    "esempio": "Sul foglio si vedevano linee nette e precise."
+  },
+  "netti": {
+    "parola": "netti",
+    "categoria": "aggettivo maschile plurale",
+    "definizione": "Plurale di *netto*: chiari e decisi; detto di somme, senza tasse o spese.",
+    "esempio": "Abbiamo notato netti miglioramenti nella sua pronuncia."
+  },
+  "netto": {
+    "parola": "nettò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *nettare*: pulì, liberò dallo sporco.",
+    "esempio": "Il cameriere nettò il tavolo con uno straccio umido."
+  },
+  "ninfa": {
+    "parola": "ninfa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Nella mitologia, divinità femminile di boschi, acque o monti; in zoologia, fase giovanile di alcuni insetti.",
+    "esempio": "Secondo la leggenda, una ninfa abitava la sorgente del bosco.",
+    "etimologia": "Dal latino *nympha*, dal greco *nýmphē*."
+  },
+  "ninfe": {
+    "parola": "ninfe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *ninfa*: divinità della natura nella mitologia; forme giovanili di alcuni insetti.",
+    "esempio": "Nel dipinto le ninfe danzano vicino a un ruscello."
+  },
+  "ninna": {
+    "parola": "ninna",
+    "categoria": "sostantivo femminile",
+    "definizione": "Nel linguaggio infantile, il sonno; si usa soprattutto in *ninna nanna*, canto per far addormentare.",
+    "esempio": "Il papà canta la ninna nanna alla sua bambina."
+  },
+  "ninne": {
+    "parola": "ninne",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *ninna*: nel linguaggio infantile, dormite; anche ninnenanne.",
+    "esempio": "La zia conosce tante ninne nanne della tradizione."
+  },
+  "niveo": {
+    "parola": "niveo",
+    "categoria": "aggettivo",
+    "definizione": "Bianco come la neve; parola letteraria.",
+    "esempio": "Il cigno nuotava con il suo piumaggio niveo.",
+    "etimologia": "Dal latino *niveus*, da *nix, nivis* 'neve'."
+  },
+  "nocca": {
+    "parola": "nocca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Ciascuna delle sporgenze delle articolazioni delle dita, ben visibili quando si chiude la mano.",
+    "esempio": "Ha bussato alla porta con la nocca del dito."
+  },
+  "nomea": {
+    "parola": "nomea",
+    "categoria": "sostantivo femminile",
+    "definizione": "Fama, reputazione che si ha presso gli altri, spesso non positiva.",
+    "esempio": "Quel ristorante ha la nomea di essere caro."
+  },
+  "nonna": {
+    "parola": "nonna",
+    "categoria": "sostantivo femminile",
+    "definizione": "La madre del padre o della madre.",
+    "esempio": "La nonna mi ha insegnato a fare i biscotti."
+  },
+  "nonne": {
+    "parola": "nonne",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *nonna*: madri dei genitori.",
+    "esempio": "Le mie nonne vivono entrambe in campagna."
+  },
+  "nonni": {
+    "parola": "nonni",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *nonno*: genitori del padre o della madre.",
+    "esempio": "Domenica pranziamo dai nonni."
+  },
+  "nonno": {
+    "parola": "nonno",
+    "categoria": "sostantivo maschile",
+    "definizione": "Il padre del padre o della madre.",
+    "esempio": "Il nonno mi racconta storie di quando era piccolo.",
+    "etimologia": "Dal latino tardo *nonnus*."
+  },
+  "norma": {
+    "parola": "norma",
+    "categoria": "sostantivo femminile",
+    "definizione": "Regola da seguire; ciò che è normale o abituale.",
+    "esempio": "Per norma, in biblioteca si parla a bassa voce.",
+    "etimologia": "Dal latino *norma* 'squadra, regola'."
+  },
+  "norme": {
+    "parola": "norme",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *norma*: regole, disposizioni.",
+    "esempio": "Rispettiamo le norme di sicurezza in palestra."
+  },
+  "notte": {
+    "parola": "notte",
+    "categoria": "sostantivo femminile",
+    "definizione": "Parte del giorno in cui è buio, dal tramonto all'alba.",
+    "esempio": "Stanotte abbiamo visto molte stelle cadenti.",
+    "etimologia": "Dal latino *nox, noctis*."
+  },
+  "notti": {
+    "parola": "notti",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *notte*: periodi di buio tra il tramonto e l'alba.",
+    "esempio": "In montagna abbiamo dormito tre notti in tenda."
+  },
+  "nozze": {
+    "parola": "nozze",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Matrimonio e la festa con cui si celebra.",
+    "esempio": "Le nozze di mia cugina saranno a giugno.",
+    "etimologia": "Dal latino *nuptiae*."
+  },
+  "nullo": {
+    "parola": "nullo",
+    "categoria": "aggettivo",
+    "definizione": "Che non ha valore o effetto; inesistente. Detto di un voto o di un gol, non valido.",
+    "esempio": "L'arbitro ha giudicato nullo il gol per fuorigioco.",
+    "etimologia": "Dal latino *nullus* 'nessuno'."
+  },
+  "nuora": {
+    "parola": "nuora",
+    "categoria": "sostantivo femminile",
+    "definizione": "La moglie del figlio, rispetto ai genitori di lui.",
+    "esempio": "La signora Rosa va molto d'accordo con sua nuora.",
+    "etimologia": "Dal latino *nurus*."
+  },
+  "nuoto": {
+    "parola": "nuotò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *nuotare*: si mosse nell'acqua con braccia e gambe.",
+    "esempio": "Il ragazzo nuotò fino alla boa e poi tornò a riva."
+  },
+  "nuova": {
+    "parola": "nuova",
+    "categoria": "aggettivo femminile",
+    "definizione": "Femminile di *nuovo*: fatta o comprata da poco; diversa da prima.",
+    "esempio": "Mia sorella ha una nuova bicicletta rossa."
+  },
+  "nuove": {
+    "parola": "nuove",
+    "categoria": "aggettivo femminile plurale",
+    "definizione": "Femminile plurale di *nuovo*: recenti, mai usate o mai viste.",
+    "esempio": "Abbiamo comprato scarpe nuove per la gita."
+  },
+  "nuovi": {
+    "parola": "nuovi",
+    "categoria": "aggettivo maschile plurale",
+    "definizione": "Plurale di *nuovo*: recenti, appena arrivati o mai usati.",
+    "esempio": "In classe sono arrivati due compagni nuovi."
+  },
+  "nuovo": {
+    "parola": "nuovo",
+    "categoria": "aggettivo",
+    "definizione": "Fatto, comprato o conosciuto da poco tempo; mai usato; diverso dal precedente.",
+    "esempio": "Il nuovo parco giochi è pieno di bambini.",
+    "etimologia": "Dal latino *novus*."
+  },
+  "obice": {
+    "parola": "obice",
+    "categoria": "sostantivo maschile",
+    "definizione": "Cannone a canna corta che spara proiettili con traiettoria curva; anche il proiettile stesso.",
+    "esempio": "Nel museo militare è esposto un vecchio obice."
+  },
+  "oboli": {
+    "parola": "oboli",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *obolo*: piccole offerte in denaro.",
+    "esempio": "Grazie agli oboli dei fedeli è stato restaurato il campanile."
+  },
+  "obolo": {
+    "parola": "obolo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Piccola offerta di denaro, spesso per beneficenza; in origine, antica moneta greca.",
+    "esempio": "Ognuno ha dato il suo obolo per la festa del quartiere.",
+    "etimologia": "Dal greco *obolós*, nome di una moneta."
+  },
+  "occhi": {
+    "parola": "occhi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *occhio*: gli organi della vista.",
+    "esempio": "La bambina ha grandi occhi azzurri."
+  },
+  "odore": {
+    "parola": "odore",
+    "categoria": "sostantivo maschile",
+    "definizione": "Ciò che si percepisce con il naso, piacevole o sgradevole.",
+    "esempio": "Dalla cucina arriva un buon odore di pane.",
+    "etimologia": "Dal latino *odor*."
+  },
+  "odori": {
+    "parola": "odori",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *odore*; in cucina, *gli odori* sono le erbe aromatiche e le verdure per insaporire.",
+    "esempio": "Al mercato ho comprato gli odori per il brodo."
+  },
+  "ogiva": {
+    "parola": "ogiva",
+    "categoria": "sostantivo femminile",
+    "definizione": "Arco a sesto acuto, tipico dello stile gotico; anche la punta di un proiettile o di un razzo.",
+    "esempio": "Le finestre della cattedrale terminano con un'ogiva.",
+    "etimologia": "Dal francese *ogive*."
+  },
+  "oliva": {
+    "parola": "oliva",
+    "categoria": "sostantivo femminile",
+    "definizione": "Piccolo frutto ovale dell'olivo, verde o nero, da cui si ricava l'olio.",
+    "esempio": "Sulla pizza ho messo un'oliva nera.",
+    "etimologia": "Dal latino *oliva*."
+  },
+  "olive": {
+    "parola": "olive",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *oliva*: frutti dell'olivo.",
+    "esempio": "A novembre raccogliamo le olive con tutta la famiglia."
+  },
+  "olivi": {
+    "parola": "olivi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *olivo*: alberi che producono le olive.",
+    "esempio": "La collina è coperta di olivi secolari."
+  },
+  "olivo": {
+    "parola": "olivo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Albero sempreverde tipico del Mediterraneo, con foglie argentate, che produce le olive.",
+    "esempio": "Nel cortile c'è un olivo piantato dal bisnonno.",
+    "etimologia": "Dal latino *olivum*."
+  },
+  "ombra": {
+    "parola": "ombra",
+    "categoria": "sostantivo femminile",
+    "definizione": "Zona dove non arriva la luce diretta perché un corpo la blocca; sagoma scura proiettata.",
+    "esempio": "Ci siamo seduti all'ombra di un grande albero.",
+    "etimologia": "Dal latino *umbra*."
+  },
+  "ombre": {
+    "parola": "ombre",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *ombra*: zone o sagome scure; in senso figurato, dubbi.",
+    "esempio": "Al tramonto le ombre si allungano sul prato."
+  },
+  "omega": {
+    "parola": "omega",
+    "categoria": "sostantivo maschile o femminile invariabile",
+    "definizione": "Ultima lettera dell'alfabeto greco; in senso figurato, la fine di qualcosa.",
+    "esempio": "Dall'alfa all'omega significa dall'inizio alla fine.",
+    "etimologia": "Dal greco *ō méga* 'o grande'."
+  },
+  "omeri": {
+    "parola": "omeri",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *omero*: le ossa lunghe del braccio.",
+    "esempio": "Lo scheletro mostra chiaramente i due omeri."
+  },
+  "omero": {
+    "parola": "omero",
+    "categoria": "sostantivo maschile",
+    "definizione": "Osso lungo del braccio, tra la spalla e il gomito.",
+    "esempio": "Cadendo con lo skateboard si è incrinato l'omero.",
+    "etimologia": "Dal latino *umerus* 'spalla'."
+  },
+  "omini": {
+    "parola": "omini",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *omino*: piccoli uomini; anche figurine o disegni di persone.",
+    "esempio": "Il bambino ha disegnato tanti omini colorati."
+  },
+  "omino": {
+    "parola": "omino",
+    "categoria": "sostantivo maschile",
+    "definizione": "Diminutivo di *uomo*: uomo piccolo o simpatico; anche figura stilizzata di persona.",
+    "esempio": "Un omino con il cappello vendeva castagne in piazza."
+  },
+  "onere": {
+    "parola": "onere",
+    "categoria": "sostantivo maschile",
+    "definizione": "Peso, obbligo o responsabilità; anche spesa da sostenere.",
+    "esempio": "L'onere di organizzare la gita è toccato a me.",
+    "etimologia": "Dal latino *onus, oneris* 'peso'."
+  },
+  "oneri": {
+    "parola": "oneri",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *onere*: obblighi, responsabilità o spese.",
+    "esempio": "Chi guida il gruppo ha onori ma anche oneri."
+  },
+  "onice": {
+    "parola": "onice",
+    "categoria": "sostantivo femminile",
+    "definizione": "Pietra dura a strati di diversi colori, usata per gioielli e oggetti decorativi.",
+    "esempio": "La zia indossava un anello con una pietra di onice nera.",
+    "etimologia": "Dal greco *ónyx* 'unghia'."
+  },
+  "onore": {
+    "parola": "onore",
+    "categoria": "sostantivo maschile",
+    "definizione": "Dignità e rispetto di sé; stima pubblica; anche privilegio.",
+    "esempio": "È un onore per me ricevere questo premio.",
+    "etimologia": "Dal latino *honor*."
+  },
+  "onori": {
+    "parola": "onori",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *onore*: riconoscimenti, segni di rispetto.",
+    "esempio": "Il campione è stato accolto con grandi onori in città."
+  },
+  "opaca": {
+    "parola": "opaca",
+    "categoria": "aggettivo femminile",
+    "definizione": "Femminile di *opaco*: non lucida, che non lascia passare la luce.",
+    "esempio": "Ho scelto una vernice opaca per la mia camera."
+  },
+  "opaco": {
+    "parola": "opaco",
+    "categoria": "aggettivo",
+    "definizione": "Che non lascia passare la luce o non riflette; non lucido; in senso figurato, poco chiaro.",
+    "esempio": "Il vetro opaco del bagno non lascia vedere dentro.",
+    "etimologia": "Dal latino *opacus* 'ombroso'."
+  },
+  "opale": {
+    "parola": "opale",
+    "categoria": "sostantivo maschile o femminile",
+    "definizione": "Pietra preziosa con riflessi di molti colori, usata per gioielli.",
+    "esempio": "Il ciondolo di opale brillava alla luce del sole.",
+    "etimologia": "Dal latino *opalus*."
+  },
+  "opali": {
+    "parola": "opali",
+    "categoria": "sostantivo plurale",
+    "definizione": "Plurale di *opale*: pietre preziose dai riflessi colorati.",
+    "esempio": "In vetrina c'erano orecchini con piccoli opali."
+  },
+  "opera": {
+    "parola": "opera",
+    "categoria": "sostantivo femminile",
+    "definizione": "Lavoro, attività; risultato di un lavoro artistico; anche spettacolo musicale cantato.",
+    "esempio": "Stasera andiamo all'opera a sentire Verdi.",
+    "etimologia": "Dal latino *opera* 'lavoro'."
+  },
+  "opere": {
+    "parola": "opere",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *opera*: lavori, creazioni artistiche o costruzioni.",
+    "esempio": "Nella mostra ci sono le opere di giovani pittori."
+  },
+  "orafi": {
+    "parola": "orafi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *orafo*: artigiani che lavorano l'oro e i metalli preziosi.",
+    "esempio": "In questa via lavorano molti orafi esperti."
+  },
+  "orafo": {
+    "parola": "orafo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Artigiano che lavora l'oro e altri metalli preziosi per creare gioielli.",
+    "esempio": "L'orafo ha ridotto la misura del mio anello."
+  },
+  "orale": {
+    "parola": "orale",
+    "categoria": "aggettivo; sostantivo maschile",
+    "definizione": "Che riguarda la bocca; detto a voce e non per scritto. Come sostantivo, esame a voce.",
+    "esempio": "Domani ho l'esame orale di storia.",
+    "etimologia": "Dal latino *os, oris* 'bocca'."
+  },
+  "orali": {
+    "parola": "orali",
+    "categoria": "aggettivo plurale; sostantivo maschile plurale",
+    "definizione": "Plurale di *orale*: fatti a voce; anche esami a voce.",
+    "esempio": "Le interrogazioni orali cominciano la prossima settimana."
+  },
+  "orari": {
+    "parola": "orari",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *orario*: ore stabilite per un'attività, un servizio o un mezzo di trasporto.",
+    "esempio": "Controlla gli orari dei treni prima di partire."
+  },
+  "orata": {
+    "parola": "orata",
+    "categoria": "sostantivo femminile",
+    "definizione": "Pesce di mare dalla carne pregiata, con una striscia dorata tra gli occhi.",
+    "esempio": "Per cena abbiamo mangiato un'orata al forno con patate.",
+    "etimologia": "Dal latino *aurata* 'dorata'."
+  },
+  "orate": {
+    "parola": "orate",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *orata*: pesci di mare dalla carne pregiata.",
+    "esempio": "Il pescivendolo aveva orate freschissime."
+  },
+  "orche": {
+    "parola": "orche",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *orca*: grandi cetacei bianchi e neri che vivono in gruppo negli oceani.",
+    "esempio": "Dalla nave abbiamo visto un gruppo di orche."
+  },
+  "orchi": {
+    "parola": "orchi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *orco*: giganti cattivi delle fiabe.",
+    "esempio": "Nella fiaba gli orchi vivevano in un castello tra le nuvole."
+  },
+  "orcio": {
+    "parola": "orcio",
+    "categoria": "sostantivo maschile",
+    "definizione": "Grande vaso di terracotta, con due manici, usato per conservare olio o altri liquidi.",
+    "esempio": "In cantina c'è un vecchio orcio pieno di olio."
+  },
+  "ormai": {
+    "parola": "ormai",
+    "categoria": "avverbio",
+    "definizione": "A questo punto, adesso; indica che qualcosa è già successo o non si può più cambiare.",
+    "esempio": "Ormai è tardi, torniamo a casa.",
+    "etimologia": "Composto di *ora* e *mai*."
+  },
+  "osare": {
+    "parola": "osare",
+    "categoria": "verbo",
+    "definizione": "Avere il coraggio di fare qualcosa di difficile o rischioso.",
+    "esempio": "Nessuno voleva osare un tuffo dallo scoglio più alto.",
+    "etimologia": "Dal latino parlato *ausare*, da *audere*."
+  },
+  "ossee": {
+    "parola": "ossee",
+    "categoria": "aggettivo femminile plurale",
+    "definizione": "Femminile plurale di *osseo*: che riguardano le ossa.",
+    "esempio": "Il latte aiuta a mantenere sane le strutture ossee."
+  },
+  "osseo": {
+    "parola": "osseo",
+    "categoria": "aggettivo",
+    "definizione": "Che riguarda le ossa o è fatto di osso.",
+    "esempio": "Il midollo osseo produce le cellule del sangue."
+  },
+  "ovale": {
+    "parola": "ovale",
+    "categoria": "aggettivo; sostantivo maschile",
+    "definizione": "Che ha la forma allungata e arrotondata di un uovo; come sostantivo, figura di questa forma.",
+    "esempio": "In salotto c'è un tavolo ovale di legno.",
+    "etimologia": "Dal latino *ovum* 'uovo'."
+  },
+  "ovest": {
+    "parola": "ovest",
+    "categoria": "sostantivo maschile",
+    "definizione": "Punto cardinale dove tramonta il sole; occidente.",
+    "esempio": "Il sole tramonta a ovest.",
+    "etimologia": "Dal francese *ouest*, di origine inglese."
+  },
+  "ovile": {
+    "parola": "ovile",
+    "categoria": "sostantivo maschile",
+    "definizione": "Recinto o stalla dove si tengono le pecore; in senso figurato, casa o gruppo d'origine.",
+    "esempio": "La sera il pastore riporta il gregge all'ovile.",
+    "etimologia": "Dal latino *ovile*, da *ovis* 'pecora'."
+  },
+  "ovili": {
+    "parola": "ovili",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *ovile*: recinti per le pecore.",
+    "esempio": "Sull'altopiano si vedono vecchi ovili di pietra."
+  },
+  "ovina": {
+    "parola": "ovina",
+    "categoria": "aggettivo femminile",
+    "definizione": "Femminile di *ovino*: che riguarda le pecore.",
+    "esempio": "In Sardegna l'allevamento di razza ovina è molto diffuso."
+  },
+  "ovine": {
+    "parola": "ovine",
+    "categoria": "aggettivo femminile plurale",
+    "definizione": "Femminile plurale di *ovino*: relative alle pecore.",
+    "esempio": "Le carni ovine sono tipiche della cucina di Pasqua."
+  },
+  "ovini": {
+    "parola": "ovini",
+    "categoria": "sostantivo maschile plurale; aggettivo",
+    "definizione": "Plurale di *ovino*: pecore e animali simili; come aggettivo, relativi alle pecore.",
+    "esempio": "Il pastore alleva ovini e qualche capra."
+  },
+  "ovvia": {
+    "parola": "ovvia",
+    "categoria": "aggettivo femminile",
+    "definizione": "Femminile di *ovvio*: chiara, evidente, che non ha bisogno di spiegazioni.",
+    "esempio": "La risposta era così ovvia che tutti hanno riso."
+  },
+  "ovvio": {
+    "parola": "ovviò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *ovviare*: rimediò, trovò una soluzione a un problema.",
+    "esempio": "Il tecnico ovviò al guasto con un pezzo di ricambio."
+  },
+  "ozono": {
+    "parola": "ozono",
+    "categoria": "sostantivo maschile",
+    "definizione": "Gas formato da tre atomi di ossigeno; nell'alta atmosfera forma uno strato che protegge dai raggi del sole.",
+    "esempio": "Lo strato di ozono ci protegge dai raggi ultravioletti.",
+    "etimologia": "Dal greco *ózein* 'avere odore'."
+  },
+  "pacca": {
+    "parola": "pacca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Colpo dato con la mano aperta, spesso in modo amichevole, sulla spalla o sulla schiena.",
+    "esempio": "L'allenatore mi ha dato una pacca sulla spalla dopo il gol."
+  },
+  "pacco": {
+    "parola": "pacco",
+    "categoria": "sostantivo maschile",
+    "definizione": "Oggetto o insieme di oggetti avvolti e legati per essere spediti o trasportati.",
+    "esempio": "Il corriere ha lasciato un pacco davanti alla porta."
+  },
+  "padre": {
+    "parola": "padre",
+    "categoria": "sostantivo maschile",
+    "definizione": "Uomo che ha avuto figli, rispetto ai figli stessi; anche titolo di alcuni religiosi.",
+    "esempio": "Mio padre mi ha insegnato ad andare in bicicletta.",
+    "etimologia": "Dal latino *pater*."
+  },
+  "padri": {
+    "parola": "padri",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *padre*: uomini rispetto ai propri figli; anche antenati o fondatori.",
+    "esempio": "Alla partita di calcio c'erano molti padri a fare il tifo."
+  },
+  "paese": {
+    "parola": "paese",
+    "categoria": "sostantivo maschile",
+    "definizione": "Piccolo centro abitato; anche nazione, stato.",
+    "esempio": "D'estate torniamo nel paese dove è nata la nonna.",
+    "etimologia": "Dal latino *pagensis*, da *pagus* 'villaggio'."
+  },
+  "paesi": {
+    "parola": "paesi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *paese*: piccoli centri abitati o nazioni.",
+    "esempio": "Il fiume attraversa tre paesi prima di arrivare al mare."
+  },
+  "palco": {
+    "parola": "palco",
+    "categoria": "sostantivo maschile",
+    "definizione": "Struttura rialzata dove si esibiscono artisti o oratori; a teatro, piccolo spazio riservato per gli spettatori.",
+    "esempio": "La cantante è salita sul palco tra gli applausi."
+  },
+  "palio": {
+    "parola": "palio",
+    "categoria": "sostantivo maschile",
+    "definizione": "Gara tradizionale tra contrade o quartieri, come quella di Siena; anche il drappo dato in premio.",
+    "esempio": "Ogni estate migliaia di persone assistono al Palio di Siena.",
+    "etimologia": "Dal latino *pallium* 'mantello, drappo'."
+  },
+  "palla": {
+    "parola": "palla",
+    "categoria": "sostantivo femminile",
+    "definizione": "Oggetto rotondo usato per giocare; in generale, qualsiasi corpo di forma sferica.",
+    "esempio": "I bambini giocano a palla nel cortile."
+  },
+  "palle": {
+    "parola": "palle",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *palla*: oggetti rotondi per giocare o decorare.",
+    "esempio": "Abbiamo appeso palle colorate all'albero di Natale."
+  },
+  "palma": {
+    "parola": "palma",
+    "categoria": "sostantivo femminile",
+    "definizione": "Albero dei paesi caldi con tronco alto e foglie grandi in cima; anche la parte interna della mano.",
+    "esempio": "Sulla spiaggia c'era una palma piena di datteri.",
+    "etimologia": "Dal latino *palma*."
+  },
+  "palme": {
+    "parola": "palme",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *palma*: alberi dei paesi caldi; anche le parti interne delle mani.",
+    "esempio": "Il lungomare è decorato da una fila di palme."
+  },
+  "palmi": {
+    "parola": "palmi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *palmo*: parti interne delle mani; anche antica misura di lunghezza.",
+    "esempio": "Il mago mostrò i palmi vuoti al pubblico."
+  },
+  "palmo": {
+    "parola": "palmo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Parte interna della mano; anche misura pari alla larghezza della mano aperta.",
+    "esempio": "Il pulcino stava tutto nel palmo della mia mano.",
+    "etimologia": "Dal latino *palmus*."
+  },
+  "palto": {
+    "parola": "paltò",
+    "categoria": "sostantivo maschile invariabile",
+    "definizione": "Cappotto pesante, da uomo o da donna, per l'inverno.",
+    "esempio": "Il nonno indossava il suo vecchio paltò grigio.",
+    "etimologia": "Dal francese *paletot*."
+  },
+  "panca": {
+    "parola": "panca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Sedile lungo e stretto, di legno o pietra, su cui possono sedersi più persone.",
+    "esempio": "Ci siamo seduti sulla panca di legno fuori dal rifugio."
+  },
+  "pance": {
+    "parola": "pance",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *pancia*: le parti anteriori del corpo tra petto e bacino.",
+    "esempio": "Dopo il pranzo di Natale avevamo tutti le pance piene."
+  },
+  "panda": {
+    "parola": "panda",
+    "categoria": "sostantivo maschile invariabile",
+    "definizione": "Grande mammifero bianco e nero della Cina, simile a un orso, che mangia soprattutto bambù.",
+    "esempio": "Allo zoo il panda mangiava canne di bambù."
+  },
+  "panna": {
+    "parola": "panna",
+    "categoria": "sostantivo femminile",
+    "definizione": "Parte grassa del latte, usata in cucina o montata per guarnire dolci.",
+    "esempio": "Vorrei una cioccolata calda con la panna, per favore."
+  },
+  "panni": {
+    "parola": "panni",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *panno*: pezzi di stoffa; più spesso, vestiti e biancheria.",
+    "esempio": "La mamma stende i panni in terrazza."
+  },
+  "panno": {
+    "parola": "panno",
+    "categoria": "sostantivo maschile",
+    "definizione": "Tessuto, spesso di lana; pezzo di stoffa usato per pulire o coprire.",
+    "esempio": "Ho pulito gli occhiali con un panno morbido.",
+    "etimologia": "Dal latino *pannus*."
+  },
+  "pappa": {
+    "parola": "pappa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Cibo morbido per bambini piccoli; nel linguaggio familiare, il pasto.",
+    "esempio": "Il papà prepara la pappa per il bebè.",
+    "etimologia": "Voce infantile, già presente nel latino *pappa*."
+  },
+  "pappe": {
+    "parola": "pappe",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *pappa*: cibi morbidi per bambini.",
+    "esempio": "La nonna cucina pappe con verdure fresche dell'orto."
+  },
+  "parco": {
+    "parola": "parcò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *parcare*, uso raro per *parcheggiare*: lasciò fermo un veicolo.",
+    "esempio": "Il turista parcò l'auto vicino al porto."
+  },
+  "pareo": {
+    "parola": "pareo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Telo leggero e colorato che si annoda intorno al corpo, usato soprattutto al mare.",
+    "esempio": "Sopra il costume Sara indossava un pareo a fiori.",
+    "etimologia": "Dal tahitiano *pāreu*."
+  },
+  "parte": {
+    "parola": "parte",
+    "categoria": "sostantivo femminile",
+    "definizione": "Porzione di un tutto; lato, direzione; anche ruolo di un attore.",
+    "esempio": "Mi dai una parte della tua merenda?",
+    "etimologia": "Dal latino *pars, partis*."
+  },
+  "parti": {
+    "parola": "partì",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *partire*: si mise in viaggio, se ne andò.",
+    "esempio": "Il treno partì in orario dalla stazione."
+  },
+  "passo": {
+    "parola": "passò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *passare*: andò attraverso un luogo; trascorse; diede qualcosa a qualcuno.",
+    "esempio": "L'estate passò in fretta tra giochi e bagni al mare."
+  },
+  "pasta": {
+    "parola": "pasta",
+    "categoria": "sostantivo femminile",
+    "definizione": "Impasto di farina e acqua, spesso con uova, in vari formati da cuocere; anche pasticcino.",
+    "esempio": "Stasera mangiamo la pasta al pomodoro.",
+    "etimologia": "Dal latino tardo *pasta*, di origine greca."
+  },
+  "paste": {
+    "parola": "paste",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *pasta*: tipi di pasta; anche pasticcini dolci.",
+    "esempio": "La domenica compriamo le paste in pasticceria."
+  },
+  "pasti": {
+    "parola": "pasti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *pasto*: i momenti in cui si mangia, come pranzo e cena.",
+    "esempio": "È meglio non saltare i pasti."
+  },
+  "pasto": {
+    "parola": "pasto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Cibo che si mangia in un momento preciso della giornata, come il pranzo o la cena.",
+    "esempio": "La colazione è il primo pasto della giornata.",
+    "etimologia": "Dal latino *pastus*."
+  },
+  "patio": {
+    "parola": "patio",
+    "categoria": "sostantivo maschile",
+    "definizione": "Cortile interno di una casa, spesso pavimentato e circondato da portici, tipico dei paesi mediterranei.",
+    "esempio": "D'estate ceniamo nel patio sotto il pergolato.",
+    "etimologia": "Dallo spagnolo *patio*."
+  },
+  "patti": {
+    "parola": "patti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *patto*: accordi tra persone o gruppi.",
+    "esempio": "Patti chiari, amicizia lunga."
+  },
+  "patto": {
+    "parola": "pattò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *pattare*, uso raro: pareggiò, chiuse una partita in parità.",
+    "esempio": "Dopo una lunga partita a scacchi, il campione pattò con il giovane sfidante."
+  },
+  "paura": {
+    "parola": "paura",
+    "categoria": "sostantivo femminile",
+    "definizione": "Sentimento di inquietudine davanti a un pericolo vero o immaginato.",
+    "esempio": "Il mio fratellino ha paura del buio.",
+    "etimologia": "Dal latino *pavor*."
+  },
+  "paure": {
+    "parola": "paure",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *paura*: timori, preoccupazioni.",
+    "esempio": "Parlando con gli amici ho superato le mie paure."
+  },
+  "pausa": {
+    "parola": "pausa",
+    "categoria": "sostantivo femminile",
+    "definizione": "Breve interruzione di un'attività per riposare.",
+    "esempio": "Facciamo una pausa e beviamo un tè.",
+    "etimologia": "Dal latino *pausa*, di origine greca."
+  },
+  "pause": {
+    "parola": "pause",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *pausa*: brevi interruzioni; in musica, silenzi segnati sullo spartito.",
+    "esempio": "Durante lo studio è utile fare pause regolari."
+  },
+  "pazza": {
+    "parola": "pazza",
+    "categoria": "aggettivo femminile",
+    "definizione": "Femminile di *pazzo*: che agisce senza ragione; in senso scherzoso, molto entusiasta di qualcosa.",
+    "esempio": "Mia cugina va pazza per il gelato al pistacchio."
+  },
+  "pazze": {
+    "parola": "pazze",
+    "categoria": "aggettivo femminile plurale",
+    "definizione": "Femminile plurale di *pazzo*: strane, folli; spesso in senso scherzoso.",
+    "esempio": "Ieri sera abbiamo fatto risate pazze con le amiche."
+  },
+  "pazzi": {
+    "parola": "pazzi",
+    "categoria": "aggettivo maschile plurale",
+    "definizione": "Plurale di *pazzo*: privi di buon senso; in senso scherzoso, molto appassionati.",
+    "esempio": "I miei amici vanno pazzi per i videogiochi."
+  },
+  "pazzo": {
+    "parola": "pazzo",
+    "categoria": "aggettivo",
+    "definizione": "Che non ragiona in modo normale; in senso scherzoso, strano, esagerato o molto entusiasta.",
+    "esempio": "Correre sotto la grandine è un'idea da pazzo!"
+  },
+  "pegni": {
+    "parola": "pegni",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *pegno*: oggetti dati come garanzia; nei giochi, piccole penitenze.",
+    "esempio": "Chi perde al gioco deve pagare i pegni."
+  },
+  "pegno": {
+    "parola": "pegno",
+    "categoria": "sostantivo maschile",
+    "definizione": "Oggetto dato come garanzia di un debito; segno, prova di un sentimento.",
+    "esempio": "Gli regalò un braccialetto come pegno d'amicizia.",
+    "etimologia": "Dal latino *pignus*."
+  },
+  "pelle": {
+    "parola": "pelle",
+    "categoria": "sostantivo femminile",
+    "definizione": "Strato che ricopre il corpo dell'uomo e degli animali; anche cuoio lavorato.",
+    "esempio": "Al mare metto la crema per proteggere la pelle.",
+    "etimologia": "Dal latino *pellis*."
+  },
+  "pelli": {
+    "parola": "pelli",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *pelle*: strati esterni del corpo; anche cuoi conciati.",
+    "esempio": "Gli uomini preistorici si coprivano con pelli di animali."
+  },
+  "penna": {
+    "parola": "penna",
+    "categoria": "sostantivo femminile",
+    "definizione": "Strumento per scrivere con inchiostro; anche ciascuna delle piume degli uccelli.",
+    "esempio": "Mi presti una penna blu per firmare?",
+    "etimologia": "Dal latino *penna* 'piuma'."
+  },
+  "penne": {
+    "parola": "penne",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *penna*: strumenti per scrivere o piume; anche pasta corta a forma di tubo tagliato in obliquo.",
+    "esempio": "Per pranzo ho cucinato penne al sugo."
+  },
+  "perla": {
+    "parola": "perla",
+    "categoria": "sostantivo femminile",
+    "definizione": "Piccola sfera lucente che si forma dentro alcune conchiglie, usata nei gioielli; in senso figurato, cosa o persona preziosa.",
+    "esempio": "La nonna porta una collana con una perla bianca."
+  },
+  "perle": {
+    "parola": "perle",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *perla*: piccole sfere preziose; in senso figurato, cose di grande valore.",
+    "esempio": "Il libro raccoglie le perle di saggezza dei nonni."
+  },
+  "perni": {
+    "parola": "perni",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *perno*: elementi su cui ruotano o si fissano parti meccaniche.",
+    "esempio": "Il meccanico ha cambiato i perni della ruota."
+  },
+  "perno": {
+    "parola": "perno",
+    "categoria": "sostantivo maschile",
+    "definizione": "Pezzo cilindrico intorno al quale gira una parte; in senso figurato, elemento centrale.",
+    "esempio": "La porta gira su un perno di ferro."
+  },
+  "perso": {
+    "parola": "perso",
+    "categoria": "participio passato; aggettivo",
+    "definizione": "Participio passato di *perdere*. Come aggettivo: smarrito, che non si trova più; anche confuso.",
+    "esempio": "Ho perso l'autobus e sono arrivato tardi."
+  },
+  "pesca": {
+    "parola": "pesca",
+    "categoria": "sostantivo femminile",
+    "definizione": "Frutto rotondo e succoso con buccia vellutata e nocciolo; con la *e* aperta, attività del pescare.",
+    "esempio": "A merenda ho mangiato una pesca matura.",
+    "etimologia": "Per il frutto, dal latino *persica*, cioè 'frutto della Persia'."
+  },
+  "pesce": {
+    "parola": "pesce",
+    "categoria": "sostantivo maschile",
+    "definizione": "Animale che vive nell'acqua e respira con le branchie; anche la sua carne come cibo.",
+    "esempio": "Il venerdì mangiamo spesso pesce alla griglia.",
+    "etimologia": "Dal latino *piscis*."
+  },
+  "pesci": {
+    "parola": "pesci",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *pesce*: animali acquatici con branchie e pinne.",
+    "esempio": "Nell'acquario nuotano pesci rossi e gialli."
+  },
+  "peste": {
+    "parola": "peste",
+    "categoria": "sostantivo femminile",
+    "definizione": "Grave malattia contagiosa che in passato causò epidemie; in senso scherzoso, bambino molto vivace.",
+    "esempio": "Quel bambino è una vera peste, non sta fermo un attimo!",
+    "etimologia": "Dal latino *pestis*."
+  },
+  "pesto": {
+    "parola": "pestò",
+    "categoria": "verbo",
+    "definizione": "Terza persona singolare del passato remoto di *pestare*: schiacciò con forza; mise il piede sopra qualcosa.",
+    "esempio": "Nel buio, Luca pestò la coda del gatto."
+  },
+  "petti": {
+    "parola": "petti",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *petto*: parti anteriori del torace; anche tagli di carne.",
+    "esempio": "Per cena ho comprato due petti di pollo."
+  },
+  "petto": {
+    "parola": "petto",
+    "categoria": "sostantivo maschile",
+    "definizione": "Parte anteriore del torace, tra il collo e la pancia.",
+    "esempio": "Il campione si mise la mano sul petto durante l'inno.",
+    "etimologia": "Dal latino *pectus*."
+  },
+  "pezze": {
+    "parola": "pezze",
+    "categoria": "sostantivo femminile plurale",
+    "definizione": "Plurale di *pezza*: pezzi di stoffa usati per pulire o per rattoppare.",
+    "esempio": "La sarta ha cucito pezze colorate sui jeans."
+  },
+  "pezzi": {
+    "parola": "pezzi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *pezzo*: parti di un oggetto; singoli elementi di una serie.",
+    "esempio": "Il puzzle ha mille pezzi."
+  },
+  "pezzo": {
+    "parola": "pezzo",
+    "categoria": "sostantivo maschile",
+    "definizione": "Parte staccata o separata di qualcosa; singolo elemento; anche brano musicale.",
+    "esempio": "Posso avere un altro pezzo di torta?"
+  },
+  "piaga": {
+    "parola": "piaga",
+    "categoria": "sostantivo femminile",
+    "definizione": "Ferita aperta della pelle che fatica a guarire; in senso figurato, grave male della società.",
+    "esempio": "L'abbandono dei rifiuti è una piaga per i nostri boschi.",
+    "etimologia": "Dal latino *plaga* 'colpo, ferita'."
+  },
+  "piana": {
+    "parola": "piana",
+    "categoria": "sostantivo femminile; aggettivo femminile",
+    "definizione": "Zona di terreno pianeggiante, pianura; come aggettivo, femminile di *piano*.",
+    "esempio": "Dalla collina si vede tutta la piana coltivata."
+  },
+  "piani": {
+    "parola": "piani",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *piano*: livelli di un edificio; progetti; superfici piatte.",
+    "esempio": "Il palazzo dove abito ha sei piani."
+  },
+  "piano": {
+    "parola": "piano",
+    "categoria": "sostantivo maschile; aggettivo; avverbio",
+    "definizione": "Superficie piatta; livello di un edificio; progetto; pianoforte. Come avverbio: lentamente, a bassa voce.",
+    "esempio": "Parla piano, il bambino sta dormendo.",
+    "etimologia": "Dal latino *planus* 'piatto'."
+  },
+  "picco": {
+    "parola": "picco",
+    "categoria": "sostantivo maschile",
+    "definizione": "Cima appuntita di una montagna; in senso figurato, punto più alto di un valore. *A picco*: verticale.",
+    "esempio": "A mezzogiorno il caldo ha raggiunto il suo picco."
+  },
+  "piede": {
+    "parola": "piede",
+    "categoria": "sostantivo maschile",
+    "definizione": "Parte del corpo all'estremità della gamba, su cui ci si appoggia per stare in piedi e camminare.",
+    "esempio": "Mi sono fatto male al piede giocando a calcio.",
+    "etimologia": "Dal latino *pes, pedis*."
+  },
+  "piedi": {
+    "parola": "piedi",
+    "categoria": "sostantivo maschile plurale",
+    "definizione": "Plurale di *piede*: le estremità delle gambe.",
+    "esempio": "Andiamo a scuola a piedi perché è vicina."
+  },
+  "piega": {
+    "parola": "piega",
+    "categoria": "sostantivo femminile",
+    "definizione": "Segno che resta su stoffa o carta piegata; in senso figurato, andamento di una situazione.",
+    "esempio": "Stira bene la camicia, ha ancora una piega sulla manica."
+  }
+}

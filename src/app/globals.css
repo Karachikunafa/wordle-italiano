@@ -1,0 +1,301 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------------------------------------------ tokens */
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-correct: var(--correct);
+  --color-present: var(--present);
+  --color-absent: var(--absent);
+
+  --radius-tile: 10px;
+  --radius-card: 16px;
+}
+
+:root {
+  /* type scale */
+  --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.875rem);
+  --step-0: clamp(0.95rem, 0.92rem + 0.15vw, 1.0625rem);
+  --step-1: clamp(1.1rem, 1.04rem + 0.3vw, 1.3rem);
+  --step-2: clamp(1.3rem, 1.18rem + 0.6vw, 1.7rem);
+  --step-3: clamp(1.6rem, 1.38rem + 1.1vw, 2.3rem);
+  /* spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+
+  /* light theme */
+  --ink: #17202b;
+  --muted: #526071;
+  --surface: #fbfaf7;
+  --card: #ffffff;
+  --line: #e3e0d8;
+  --brand: #2e7d4f;
+  --shadow: 0 1px 2px rgb(23 32 43 / 0.05), 0 8px 24px -12px rgb(23 32 43 / 0.18);
+
+  --correct: #2e7d4f;
+  --correct-ink: #ffffff;
+  --present: #d9a52b;
+  --present-ink: #1b1505;
+  --absent: #64748b;
+  --absent-ink: #ffffff;
+  --tile-empty: #ffffff;
+  --tile-border: #d4d0c6;
+  --tile-filled-border: #8a8f98;
+  --key: #e7e4dc;
+  --key-ink: #17202b;
+
+  --tricolore: linear-gradient(90deg, #009246 0 33.33%, #f4f5f0 33.33% 66.66%, #ce2b37 66.66%);
+  color-scheme: light;
+}
+
+.dark {
+  --ink: #eceae4;
+  --muted: #a3acb8;
+  --surface: #12161c;
+  --card: #1a2029;
+  --line: #2a323d;
+  --brand: #4aa872;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 10px 30px -12px rgb(0 0 0 / 0.6);
+  --absent: #3b4452;
+  --tile-empty: #12161c;
+  --tile-border: #343d49;
+  --tile-filled-border: #6b7480;
+  --key: #2b333f;
+  --key-ink: #eceae4;
+  --tricolore: linear-gradient(90deg, #009246 0 33.33%, #d8d8d0 33.33% 66.66%, #ce2b37 66.66%);
+  color-scheme: dark;
+}
+
+/* High-contrast / colour-blind palette: orange + blue */
+.hc {
+  --correct: #c2410c;
+  --correct-ink: #ffffff;
+  --present: #1d4ed8;
+  --present-ink: #ffffff;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--step-0);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.tricolore { height: 3px; background: var(--tricolore); }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow);
+}
+
+.sr-only-focusable:not(:focus) {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* ------------------------------------------------------------------ game layout */
+/*
+ * The board must fit above the fold on 375×667 together with header, H1 and
+ * keyboard. Tile size is derived from the available height and width.
+ */
+.game {
+  --cols: 5;
+  --header-h: 53px; /* sticky header incl. tricolore line */
+  --intro-h: 72px; /* H1 (two lines on phones) + subtitle */
+  --kbd-h: 164px; /* 3 rows of 50px keys + gaps */
+  --chrome-h: 68px; /* top padding + status row + the two 12px gaps + safety */
+  --tile: min(
+    58px,
+    calc((100vw - 2rem - (var(--cols) - 1) * 6px) / var(--cols)),
+    calc((100svh - var(--header-h) - var(--intro-h) - var(--kbd-h) - var(--chrome-h)) / 6 - 5px)
+  );
+}
+.game.no-kbd { --kbd-h: 0px; }
+
+.board {
+  display: grid;
+  grid-template-rows: repeat(6, var(--tile));
+  gap: 6px;
+  justify-content: center;
+}
+.board-row {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), var(--tile));
+  gap: 6px;
+}
+
+.tile {
+  position: relative;
+  width: var(--tile);
+  height: var(--tile);
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--tile-border);
+  border-radius: var(--radius-tile);
+  background: var(--tile-empty);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: calc(var(--tile) * 0.5);
+  text-transform: uppercase;
+  user-select: none;
+  transform-style: preserve-3d;
+}
+.tile[data-filled="true"] { border-color: var(--tile-filled-border); }
+.tile[data-state="correct"] { background: var(--correct); border-color: var(--correct); color: var(--correct-ink); }
+.tile[data-state="present"] { background: var(--present); border-color: var(--present); color: var(--present-ink); }
+.tile[data-state="absent"] { background: var(--absent); border-color: var(--absent); color: var(--absent-ink); }
+/* Non-colour cue: green = bar at the bottom, yellow = dot in the corner */
+.tile[data-state="correct"]::after,
+.tile[data-state="present"]::after {
+  content: "";
+  position: absolute;
+  background: currentColor;
+  opacity: 0.85;
+}
+.tile[data-state="correct"]::after { left: 22%; right: 22%; bottom: 9%; height: 3px; border-radius: 2px; }
+.tile[data-state="present"]::after { top: 9%; right: 9%; width: 6px; height: 6px; border-radius: 50%; }
+
+.tile.small { --tile: 40px; }
+
+.hint-tile { outline: 2px dashed var(--brand); outline-offset: -5px; }
+
+/* ------------------------------------------------------------------ keyboard */
+.kbd { display: grid; gap: 7px; width: 100%; max-width: 500px; margin-inline: auto; touch-action: manipulation; }
+.kbd-row { display: flex; gap: 5px; justify-content: center; }
+.key {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 50px;
+  border-radius: 8px;
+  background: var(--key);
+  color: var(--key-ink);
+  font-weight: 650;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  border: 0;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.15s, transform 0.05s;
+  -webkit-tap-highlight-color: transparent;
+}
+.key:active { transform: translateY(1px); }
+.key.wide { flex: 1.55 1 0; font-size: 0.72rem; letter-spacing: 0.02em; }
+.key[data-state="correct"] { background: var(--correct); color: var(--correct-ink); }
+.key[data-state="present"] { background: var(--present); color: var(--present-ink); }
+.key[data-state="absent"] { background: var(--absent); color: var(--absent-ink); opacity: 0.75; }
+.spacer-half { flex: 0.5 1 0; }
+
+/* ------------------------------------------------------------------ animations */
+@keyframes pop { 0% { transform: scale(1); } 40% { transform: scale(1.12); } 100% { transform: scale(1); } }
+@keyframes flip-in { 0% { transform: rotateX(0); } 50% { transform: rotateX(-90deg); } 100% { transform: rotateX(0); } }
+@keyframes shake {
+  10%, 90% { transform: translateX(-2px); }
+  20%, 80% { transform: translateX(4px); }
+  30%, 50%, 70% { transform: translateX(-7px); }
+  40%, 60% { transform: translateX(7px); }
+}
+@keyframes bounce { 0%, 20% { transform: translateY(0); } 40% { transform: translateY(-28%); } 50% { transform: translateY(4%); } 60% { transform: translateY(-12%); } 80%, 100% { transform: translateY(0); } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes toast-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+
+.tile.pop { animation: pop 0.12s ease-out; }
+.tile.flip {
+  animation: flip-in 0.5s ease-in-out var(--d, 0ms) both;
+  /* colour switches exactly at the middle of the flip */
+  transition: background-color 0s calc(var(--d, 0ms) + 250ms), border-color 0s calc(var(--d, 0ms) + 250ms), color 0s calc(var(--d, 0ms) + 250ms);
+}
+.board-row.shake { animation: shake 0.5s; }
+.tile.bounce { animation: bounce 0.9s ease var(--d, 0ms) both; }
+.fade-up { animation: fade-up 0.35s ease both; }
+.toast { animation: toast-in 0.2s ease both; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+    animation-delay: 0s !important;
+    transition-delay: 0s !important;
+  }
+}
+
+/* ------------------------------------------------------------------ dialogs */
+dialog.modal {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 0;
+  margin: auto; /* Tailwind preflight zeroes the UA margin that centres <dialog> */
+  background: var(--card);
+  color: var(--ink);
+  width: min(560px, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 2rem);
+  box-shadow: 0 30px 80px -20px rgb(0 0 0 / 0.45);
+}
+dialog.modal::backdrop { background: rgb(10 14 20 / 0.55); backdrop-filter: blur(2px); }
+dialog.modal[open] { animation: fade-up 0.22s ease both; }
+
+/* ------------------------------------------------------------------ prose (articles) */
+.prose { max-width: 70ch; }
+.prose > * + * { margin-top: 1em; }
+.prose h2 { font-size: var(--step-2); margin-top: 2.2em; scroll-margin-top: 80px; }
+.prose h3 { font-size: var(--step-1); margin-top: 1.6em; scroll-margin-top: 80px; }
+.prose p, .prose li { color: var(--ink); }
+.prose a { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.prose a:hover { text-decoration-thickness: 2px; }
+.prose ul { list-style: disc; padding-left: 1.3em; }
+.prose ol { list-style: decimal; padding-left: 1.4em; }
+.prose li + li { margin-top: 0.35em; }
+.prose strong { font-weight: 650; }
+.prose blockquote { border-left: 3px solid var(--brand); padding-left: 1em; color: var(--muted); }
+.prose table { width: 100%; border-collapse: collapse; font-size: 0.95em; display: block; overflow-x: auto; }
+.prose th, .prose td { border-bottom: 1px solid var(--line); padding: 0.5em 0.7em; text-align: left; vertical-align: top; }
+.prose th { font-weight: 650; background: color-mix(in srgb, var(--brand) 8%, transparent); }
+.prose code { font-size: 0.9em; background: color-mix(in srgb, var(--ink) 8%, transparent); padding: 0.1em 0.35em; border-radius: 5px; }
+.prose hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+
+.spoiler { filter: blur(12px); transition: filter 0.3s; user-select: none; }
+.spoiler.revealed { filter: none; user-select: auto; }
+
+@media print {
+  header, footer, nav, .no-print { display: none !important; }
+  body { background: #fff; color: #000; }
+}

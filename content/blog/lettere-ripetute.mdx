@@ -1,0 +1,169 @@
+---
+title: "Lettere doppie in Wordle: come funzionano i colori con le lettere ripetute"
+metaTitle: "Lettere doppie Wordle: i colori spiegati | Parolì"
+description: "Lettere doppie in Wordle: come si colorano le lettere ripetute, esempi con parole italiane, tabella dei casi e quante soluzioni hanno una doppia."
+slug: "lettere-ripetute"
+primaryKeyword: "lettere doppie wordle"
+secondaryKeywords: ["lettere ripetute", "due lettere uguali", "colori con doppie"]
+pillar: "A"
+category: "guide"
+isPillar: false
+author: "redazione"
+datePublished: "2026-12-10"
+dateModified: "2026-12-12"
+readingMinutes: 7
+featuredImageAlt: "Righe di Parolì con lettere doppie colorate di verde, giallo e grigio, come PALLA e SASSO"
+inBreve: "Con le lettere doppie in Wordle il gioco colora prima le lettere al posto giusto, poi segna in giallo solo le copie che restano nella soluzione: le copie in più diventano grigie. Su Parolì metà delle parole soluzione contiene almeno una lettera ripetuta."
+tldr:
+  - "Il gioco valuta in due passaggi: prima i verdi, poi i gialli per le copie rimaste."
+  - "Se scrivi più copie di quante ne abbia la soluzione, quelle in eccesso sono grigie."
+  - "Una lettera grigia accanto alla stessa lettera verde o gialla non significa che la lettera manca."
+  - "Una sola lettera colorata non esclude che la soluzione ne contenga due."
+  - "Nelle nostre soluzioni il 20,5% delle parole ha una doppia e il 50% ha almeno una lettera ripetuta."
+faq:
+  - q: "Se una lettera è verde, può comparire di nuovo nella parola?"
+    a: "Sì. Una lettera verde può essere presente anche in un'altra posizione. Il gioco te lo dice solo se scrivi una seconda copia di quella lettera."
+  - q: "Perché una lettera è grigia se la stessa lettera è gialla nella stessa riga?"
+    a: "Perché hai scritto più copie di quante ne contenga la soluzione. Il gioco colora solo le copie che esistono davvero; quelle in più diventano grigie."
+  - q: "Quali sono le doppie più comuni nelle parole italiane del gioco?"
+    a: "Tra le nostre parole soluzione le doppie più frequenti sono TT, LL, SS, CC, NN e ZZ."
+  - q: "La tastiera mi dice quante volte compare una lettera?"
+    a: "No. La tastiera mostra solo il colore migliore che una lettera ha ottenuto, non il numero di copie presenti nella parola."
+related: ["come-si-gioca", "lettere-piu-frequenti-italiano", "errori-comuni"]
+---
+
+## Come funzionano le lettere doppie in Wordle?
+
+Con le lettere doppie il gioco colora prima le lettere giuste al posto giusto, poi assegna il giallo solo alle copie che restano davvero nella soluzione. Le copie in più diventano grigie, anche se la stessa lettera compare verde o gialla nella riga.
+
+È la regola usata dal Wordle originale ed è la stessa su Parolì. Sembra un dettaglio tecnico, ma in italiano conta parecchio: le parole con le doppie, come PALLA, TETTO o SASSO, sono ovunque.
+
+Se ti serve prima un ripasso dei colori e dei sei tentativi, parti dalla [guida completa su come si gioca](/blog/come-si-gioca).
+
+## Qual è la logica dei due passaggi?
+
+Il gioco confronta il tuo tentativo con la soluzione in due passaggi, sempre nello stesso ordine. Capirlo una volta ti evita molti errori.
+
+1. **Primo passaggio, i verdi.** Il gioco controlla posizione per posizione: se la lettera coincide, la casella diventa verde. Le lettere della soluzione non abbinate vengono messe da parte e contate.
+2. **Secondo passaggio, i gialli.** Da sinistra a destra, ogni lettera non verde diventa gialla solo se tra le lettere messe da parte ne resta ancora una copia. Ogni giallo «consuma» una copia.
+3. **Tutto il resto è grigio.** Se le copie disponibili sono finite, la lettera è grigia anche se compare altrove nella parola.
+
+La conseguenza più importante: **un colore si riferisce a una singola copia della lettera, non alla lettera in generale.**
+
+## Cosa succede se scrivi una doppia che nella soluzione è singola?
+
+Se scrivi due copie di una lettera ma la soluzione ne ha una sola, solo una delle due si colora; l'altra diventa grigia. Esempio: la soluzione è **LAMPO** e tu scrivi PALLA.
+
+<Tiles word="PALLA" states="pcpaa" />
+
+Vediamo casella per casella:
+
+- **A** in seconda posizione è verde: anche LAMPO ha la A lì.
+- **P** è gialla: LAMPO contiene una P, ma in quarta posizione.
+- **La prima L** è gialla: LAMPO ha una L, in prima posizione.
+- **La seconda L** è grigia: l'unica L di LAMPO è già stata «usata» dalla prima.
+- **L'ultima A** è grigia: l'unica A di LAMPO è già verde.
+
+Quindi la riga ti dice anche quante copie ci sono: esattamente una L e una A.
+
+## Cosa succede se la soluzione ha una doppia ma tu scrivi una lettera sola?
+
+Se nella soluzione c'è una doppia ma tu scrivi la lettera una volta sola, vedi un solo colore e nessun segnale della seconda copia. Ora invertiamo l'esempio: la soluzione è **PALLA** e tu scrivi LAMPO.
+
+<Tiles word="LAMPO" states="pcapa" />
+
+La L è gialla, la A verde, la P gialla, M e O grigie. Nulla ti avvisa che le L sono due: il gioco può dirtelo solo se scrivi due L nello stesso tentativo.
+
+È uno degli [errori più comuni](/blog/errori-comuni): vedere una lettera colorata e darla per «sistemata». Quando ti restano poche lettere da provare e nessuna parola sembra adatta, pensa a una doppia.
+
+## Perché una lettera è grigia se la stessa lettera è verde?
+
+Una lettera è grigia accanto alla stessa lettera verde perché la soluzione ne contiene meno copie di quante ne hai scritte. Il verde ha la precedenza: viene assegnato per primo, e la copia in eccesso resta grigia anche se si trova prima, a sinistra. Esempio: la soluzione è **ROSSO** e tu scrivi SASSO.
+
+<Tiles word="SASSO" states="aaccc" />
+
+Le due S centrali sono verdi, come la O finale. La prima S invece è grigia: ROSSO ha soltanto due S, entrambe già abbinate dai verdi. La A è grigia perché non c'è.
+
+Lo stesso accade con una lettera verde e altre copie grigie. Se la soluzione è **MOLLA** e scrivi MAMMA:
+
+<Tiles word="MAMMA" states="caaac" />
+
+La prima M è verde, le altre due sono grigie. Attenzione: quelle M grigie non vogliono dire «niente M», ma «niente altre M oltre a quella verde». Lo stesso vale per le A: una verde in fondo, una grigia in seconda posizione.
+
+## Come si leggono tre copie della stessa lettera?
+
+Con tre copie della stessa lettera conti i colori: ogni casella verde o gialla è una copia presente nella soluzione, ogni grigia è una copia in più. Esempio: la soluzione è **CARTA** e tu scrivi AVARA.
+
+<Tiles word="AVARA" states="paapc" />
+
+Le A di AVARA sono tre. L'ultima è verde (CARTA finisce in A), la prima è gialla (c'è un'altra A, ma non in prima posizione), quella centrale è grigia. Risultato: CARTA contiene esattamente due A. La R è gialla perché in CARTA sta in terza posizione, non in quarta.
+
+Un altro caso, con la T. La soluzione è **STATO** e tu scrivi TETTO:
+
+<Tiles word="TETTO" states="paacc" />
+
+La T in quarta posizione è verde, la prima T è gialla, la T centrale è grigia. Quindi STATO ha due T: una al quarto posto e l'altra in una posizione diversa dalla prima e dalla terza. In questo caso resta solo la seconda.
+
+## Quali casi possono capitare con le lettere ripetute?
+
+I casi possibili sono pochi e si possono riassumere in una tabella. Tienila a mente quando vedi colori «strani» nella stessa riga.
+
+| Cosa scrivi | Cosa c'è nella soluzione | Cosa vedi | Esempio (tentativo → soluzione) |
+|---|---|---|---|
+| Due copie | Una copia, in un'altra posizione | Una gialla e una grigia | PALLA → LAMPO (le L) |
+| Due copie | Una copia, in una delle tue posizioni | Una verde e una grigia | PALLA → LAMPO (le A) |
+| Due copie | Due copie, nelle stesse posizioni | Due verdi | LETTO → TETTO (le T) |
+| Tre copie | Due copie | Due colorate e una grigia | SASSO → ROSSO, AVARA → CARTA, TETTO → STATO |
+| Tre copie | Una copia, in una delle tue posizioni | Una verde e due grigie | MAMMA → MOLLA (le M) |
+| Una copia | Due copie | Un solo colore, nessun avviso | LAMPO → PALLA (la L) |
+| Due copie | Nessuna | Tutte grigie | PALLA → ROSSO (le L) |
+
+La regola pratica che riassume tutto: **conta le caselle colorate di una lettera e saprai il numero minimo di copie; se ne vedi anche una grigia, conosci il numero esatto.**
+
+## Quanto sono frequenti le lettere doppie nelle parole italiane?
+
+Sono molto frequenti: nelle nostre parole soluzione circa una parola su cinque contiene una doppia, e metà delle parole ha almeno una lettera ripetuta. Ecco i dati, calcolati da noi sugli elenchi del gioco.
+
+- **Parole soluzione con una doppia** (due lettere uguali consecutive, come in PALLA): 351 su 1709, cioè il **20,5%**.
+- **Parole soluzione con almeno una lettera ripetuta** (anche non vicine, come in CARTA): 855, cioè il **50%**.
+- **Parole accettate con una doppia**: il **18,6%**; con almeno una lettera ripetuta: il **49,4%**.
+
+Le doppie più comuni tra le parole soluzione sono queste:
+
+| Doppia | Parole soluzione |
+|---|---|
+| TT | 62 |
+| LL | 51 |
+| SS | 46 |
+| CC | 37 |
+| NN | 35 |
+| ZZ | 33 |
+| PP | 21 |
+| RR | 19 |
+| FF | 14 |
+| MM | 14 |
+
+La TT è in testa, e non sorprende: pensa a GATTO, TETTO, LETTO e a tutti i participi come DETTO e FATTO. Per la frequenza delle singole lettere e la loro posizione nella parola, trovi i dati completi nell'articolo sulle [lettere più frequenti in italiano](/blog/lettere-piu-frequenti-italiano).
+
+<PlayCta />
+
+## Come puoi sfruttare le lettere ripetute per vincere?
+
+Puoi sfruttarle tenendo sempre aperta l'ipotesi della doppia e usando i colori per contare le copie. Ecco i consigli più utili:
+
+1. **Nei primi tentativi evita le doppie.** All'inizio conviene provare cinque lettere diverse, per raccogliere più informazioni.
+2. **Quando sei bloccato, pensa alle doppie.** Se le lettere note non bastano a formare una parola, la soluzione ne ripete probabilmente una: prova le doppie più comuni, come TT, LL e SS.
+3. **Non fidarti solo della tastiera.** La tastiera su schermo mostra il colore migliore di ogni lettera, non quante volte compare.
+4. **Leggi le grigie insieme alle altre.** Una lettera grigia accanto alla stessa lettera verde o gialla ti dice il numero esatto di copie.
+5. **Ricorda le vocali ripetute.** Non solo consonanti: parole come CARTA o AVARA ripetono la A senza che le due lettere siano vicine.
+
+In modalità difficile il numero di copie conta ancora di più: se un tentativo ha colorato due A, quelli successivi devono contenerne almeno due. Trovi i dettagli nella [guida alla modalità difficile](/blog/modalita-difficile). E ora che conosci il trucco, [mettilo alla prova con la parola di oggi](/).
+
+## Nota di metodo: come abbiamo calcolato questi dati?
+
+I numeri di questo articolo sono stati calcolati da noi, il 12 dicembre 2026, sugli elenchi di parole del gioco. Non provengono da fonti esterne.
+
+- **Parole soluzione**: il nostro elenco di 1709 parole di cinque lettere, comuni e adatte a tutte le età, scelte a mano.
+- **Parole accettate**: 6031 forme di cinque lettere generate dal dizionario open source Hunspell per l'italiano *dictionary-it* (licenza GPL-3.0).
+- **Trattamento**: accenti rimossi, alfabeto a-z, percentuali arrotondate a un decimale.
+- **Definizioni**: «doppia» indica due lettere uguali consecutive; «lettera ripetuta» indica una lettera che compare almeno due volte in qualsiasi posizione.

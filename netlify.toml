@@ -1,0 +1,29 @@
+# Netlify deploy (the Next.js runtime is detected automatically).
+# On Vercel, add both domains in Project → Domains and mark wordle-italiano.it as primary:
+# Vercel then 301-redirects www to the apex on its own, and next.config.ts covers the rest.
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# www and http -> https://wordle-italiano.it (301). "force" applies even when a file exists.
+[[redirects]]
+  from = "https://www.wordle-italiano.it/*"
+  to = "https://wordle-italiano.it/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.wordle-italiano.it/*"
+  to = "https://wordle-italiano.it/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://wordle-italiano.it/*"
+  to = "https://wordle-italiano.it/:splat"
+  status = 301
+  force = true
