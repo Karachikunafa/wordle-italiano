@@ -59,7 +59,7 @@ export default function HomePage() {
       <section aria-labelledby="h1" className="mx-auto max-w-xl px-4 pt-2 pb-4 sm:pt-4">
         <div className="mb-2 text-center sm:mb-3">
           <h1 id="h1" className="text-[1.15rem] font-bold leading-tight sm:text-2xl">
-            Wordle in Italiano – Indovina la parola del giorno
+            Wordle Italiano
           </h1>
           <p className="truncate text-[0.8rem] text-[var(--muted)] sm:text-sm">Sei tentativi, cinque lettere, una parola nuova ogni mezzanotte.</p>
         </div>
