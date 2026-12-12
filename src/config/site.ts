@@ -12,7 +12,7 @@ export const SITE = {
   description:
     "Parolì è un gioco di parole gratuito in italiano in cui hai sei tentativi per indovinare la parola di cinque lettere del giorno, uguale per tutti.",
   tagline: "La parola del giorno, in italiano.",
-  homeTitle: "Parolì – Wordle in italiano gratis, la parola del giorno",
+  homeTitle: "Wordle Italiano - Illimitato e Parola del giorno",
   locale: "it_IT",
   lang: "it",
   contactEmail: "info@wordle-italiano.it",
