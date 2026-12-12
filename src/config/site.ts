@@ -27,9 +27,9 @@ export const SITE = {
   launchDate: "2026-11-01",
   timeZone: "Europe/Rome",
   themeColor: "#2E7D4F",
-  /** Search-engine verification tokens (placeholders: set via env at build time). */
+  /** Search-engine verification tokens (public by design: they appear in every page's <head>). Env vars override. */
   verification: {
-    google: process.env.NEXT_PUBLIC_GSC_VERIFICATION ?? "",
+    google: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "N21NR7hUQUEJax5-RGAkgH_YHkoCzx98UEoVhu2Ss_0",
     bing: process.env.NEXT_PUBLIC_BING_VERIFICATION ?? "",
   },
   /** Plausible (cookieless) analytics domain; empty disables the script. */
