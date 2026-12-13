@@ -93,22 +93,26 @@ html {
   text-size-adjust: 100%;
 }
 
-body {
-  background: var(--surface);
-  color: var(--ink);
-  font-family: var(--font-sans);
-  font-size: var(--step-0);
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-}
+/* In the base layer so Tailwind utilities on an element (text-white,
+   font-sans…) win over these defaults. */
+@layer base {
+  body {
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: var(--step-0);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
 
-h1, h2, h3, .font-display {
-  font-family: var(--font-serif);
-  letter-spacing: -0.01em;
-  line-height: 1.2;
-}
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
 
-a { color: inherit; }
+  a { color: inherit; }
+}
 
 :focus-visible {
   outline: 3px solid var(--brand);
@@ -279,9 +283,12 @@ dialog.modal[open] { animation: fade-up 0.22s ease both; }
 .prose > * + * { margin-top: 1em; }
 .prose h2 { font-size: var(--step-2); margin-top: 2.2em; scroll-margin-top: 80px; }
 .prose h3 { font-size: var(--step-1); margin-top: 1.6em; scroll-margin-top: 80px; }
-.prose p, .prose li { color: var(--ink); }
-.prose a { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
-.prose a:hover { text-decoration-thickness: 2px; }
+/* :not([class]) — only plain Markdown text and links; styled components
+   (CTA buttons, FAQ answers…) keep their own colours. Unlayered CSS would
+   otherwise beat Tailwind utilities such as text-white. */
+.prose p:not([class]), .prose li:not([class]) { color: var(--ink); }
+.prose a:not([class]) { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.prose a:not([class]):hover { text-decoration-thickness: 2px; }
 .prose ul { list-style: disc; padding-left: 1.3em; }
 .prose ol { list-style: decimal; padding-left: 1.4em; }
 .prose li + li { margin-top: 0.35em; }
