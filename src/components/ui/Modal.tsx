@@ -50,7 +50,7 @@ export function Modal({
       }}
     >
       {open ? (
-        <div className="max-h-[calc(100dvh-2rem)] overflow-y-auto p-5 sm:p-6">
+        <div className="max-h-[calc(100dvh-2rem-2px)] overflow-y-auto overscroll-contain p-5 sm:p-6">
           <div className="mb-4 flex items-start justify-between gap-4">
             <h2 id={titleId} className="text-xl font-bold">
               {title}
@@ -106,7 +106,7 @@ export function Toggle({
       >
         <span
           aria-hidden="true"
-          className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-transform ${checked ? "translate-x-6" : "translate-x-1"}`}
+          className={`absolute top-1 left-0 h-5 w-5 rounded-full bg-white shadow transition-transform ${checked ? "translate-x-6" : "translate-x-1"}`}
         />
         <span className="sr-only">{checked ? "Attivo" : "Disattivo"}</span>
       </button>
